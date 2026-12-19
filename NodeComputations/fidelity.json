@@ -1,0 +1,201 @@
+{
+  "schema_version": 2,
+  "target": "NodeComputations",
+  "spec_module": "Challenge",
+  "sources_sha256": "61ebdb2e2d9008edf2c76b7fb85ac81c77fe3f4eb61d00adf07349607969e974",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "info-coding",
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 80,
+    "specification_definitions": 9,
+    "compared_theorems": 3,
+    "supporting": 77,
+    "note": "axiom_reports counts standalone #print axioms queries in NodeComputations/Verify.lean (3 compared and 77 supporting), not all public definitions or compiler-generated equations. The nine specification definitions are separate. Counts come from the supplied summary."
+  },
+  "domain_model_checks": [
+    {
+      "decl": "NodeComputations.ComputationStructure",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Definitions 1–2 and eq. (4)",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Arbitrary finite V and a directed relation encode every finite DAG up to relabelling. Positive transitive self-reach is forbidden. Two injections indexed by Fin n enumerate exactly the sources and sinks. Each ancestor graph is binary and distinct up to input-preserving isomorphism. Its leaves are sources since every incoming edge stays inside it. Thus input i reaches output j iff i ≠ j gives exactly the required leaf sets. Every vertex reaches a sink by finiteness and acyclicity. No topology, size cap, π constraint or construction history is imposed."
+    },
+    {
+      "decl": "NodeComputations.ComputationStructure.complexity",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Definition 3, computation-node count",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The subtype is the complement of the input image. Every non-input has two children and contributes one even if reused by several outputs. Non-input outputs count too. Finiteness and injectivity give card V − n."
+    },
+    {
+      "decl": "NodeComputations.ComputationStructure.latency",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Definition 3, longest simple directed path",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "An injective sequence of k+1 vertices has k directed edges in order. The supremum takes the maximum over all endpoints in every admissible structure. In a finite DAG a longest path starts at a source and ends at a sink, since otherwise it extends without repetition. A singleton contributes length zero. The empty carrier is possible only outside n ≥ 2."
+    },
+    {
+      "decl": "NodeComputations.IsDBT",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Section II, directed binary trees and E(a,G)",
+      "restrictions": [
+        "Interpreting the two clauses as a tree test requires ambient acyclicity, supplied at every use in ComputationStructure."
+      ],
+      "restriction_excerpts": [
+        "Acyclicity is a separate field of `ComputationStructure`."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "Every proper ancestor has a unique outgoing edge within E(a,G), allowing sharing outside it. The root cannot point back inside under acyclicity. Every vertex including the root has either no predecessors or exactly two distinct predecessors. With the record fields these are precisely finite full binary trees directed toward a. In isolation a root with a loop and one extra leaf pointing to it would pass both clauses. The record excludes it."
+    },
+    {
+      "decl": "NodeComputations.Reach",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Section II, directed reachability and E(a,G), standard reflexive transitive closure",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "ReflTransGen edge b a follows the edges from b to a, including zero edges. A directed walk yields a path by cycle removal and on a DAG already has distinct vertices. Reflexivity includes the root and permits a singleton input/output tree at n = 2."
+    },
+    {
+      "decl": "NodeComputations.SameSubtree",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Section II, partially unlabelled graph equality and Definition 1",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A single equivalence between the ancestor subtypes preserves and reflects edges and each input label. The coercions here project vertices. Each incoming edge has an ancestor as its tail. The unique sink of each ancestor DAG forces root preservation. Internal names are free and output labels need no extra matching. This distinguishes different labelled leaves and different arrangements with equal leaf sets."
+    },
+    {
+      "decl": "NodeComputations.complexityOptimalLatency",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Lemma 3 and Theorem 4, threshold in Construction 4",
+      "restrictions": [
+        "The interpretation as the complexity-optimal latency formula is for n ≥ 3. Lower inputs receive total natural values."
+      ],
+      "restriction_excerpts": [
+        "for all `n ≥ 3` (totalized for `n < 3`, where `phiStep` handles `n = 2` via `(E1)` and eq. (4) quantifies over `n ≥ 2`)."
+      ],
+      "stated_in": [
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The expression δ + ⌈log₂(n − 2^δ)⌉ uses δ = ⌊log₂(n/2)⌋. The floor quotient preserves all power-of-two comparisons. It computes a threshold, with no optimization over graphs. The extension is zero at 0, 1 and 2. E1 handles 2 before the threshold test."
+    },
+    {
+      "decl": "NodeComputations.phi",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Construction 4, eq. (2) and Table I",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Well-founded recursion on n supplies phi k at every smaller k and every natural time. The proof of k < n controls recursion only. This defines a cost in ℕ∞ with ⊤ for an unavailable construction. It does not minimize over arbitrary DAGs. The zero extension at n = 0, 1 lies outside eq. (4), and every admitted recursive size is at least 2."
+    },
+    {
+      "decl": "NodeComputations.phiStep",
+      "discipline": "info-coding",
+      "canonical_reference": "He, Cai, and Zhou (arXiv:2009.02535v3, IEEE Trans. Inf. Theory 68(1):93–104, 2022), Constructions 1–4, cases E1–E5 and eq. (2)",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The step takes an arbitrary smaller-cost function. In order it returns 0 at n = 2, the finite cast of 3n − 6 at the optimal-latency threshold or above, ⊤ below ⌈log₂(n − 1)⌉, the finite cast of nτ at 2^τ = n − 1, or the least feasible split cost. E5 ranges over sizes and times, with the three successor inequalities and overhead detailed in the audit. Its local depth test constrains construction splits only."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "There exist a finite node type `V : Type` and a valid computation structure `S : ComputationStructure 13 V` (`S ∈ 𝒮_13`) with latency `S.latency ≤ 4` and complexity `S.complexity = 43` (hence `13 + 43 = 56` total nodes).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "NodeComputations.exists_structure_thirteen_latency_four",
+      "lean_statement_sha256": "e2ede3f39e69cad1124554c2e1f65277c730f0f218a5f05ec8098467056f7f56",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "justification": "Both existential quantifiers bind one small type V and one S on it. S.finite supplies finiteness. The conjunction puts the inclusive natural bound ≤ 4 and the exact natural count 43 on that same S. Input injectivity gives 13 distinct inputs, so the complement count forces 56 vertices. Neither Fin 56 nor structure13 nor π is specified."
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Exact evaluation `phi 13 4 = 45` of the Construction 4 complexity recursion `φ(13, 4)` (matching Table I of `arXiv:2009.02535v3` and `IEEE TIT 68(1):93-104`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "NodeComputations.phi_thirteen_four_eq",
+      "lean_statement_sha256": "9b80f4d9b6a17ed0557b8c8ba3e154263685bb2f2427111b52a3c38c999d6b6b",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "justification": "There are no parameters or premises. Both arguments are naturals and 45 is finite in ℕ∞. At 13 the half quotient is 6, δ = 2 and the threshold is 2 + ⌈log₂ 9⌉ = 6. At τ = 4 the lower threshold is met and 16 ≠ 12, so the equality evaluates E5. The Table I remark is context. No graph attaining 45 is asserted."
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Refutation of Conjecture 1 / eq. (4) of `arXiv:2009.02535v3`: it is not true that for all `n ≥ 2` and `τ ≥ ⌈log₂(n - 1)⌉`, `phi n τ` is the least element of `{c : ℕ∞ | ∃ (V : Type) (S : ComputationStructure n V), S.latency ≤ τ ∧ c = (S.complexity : ℕ∞)}`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "NodeComputations.not_construction_four_minimizes_complexity",
+      "lean_statement_sha256": "ace95d0a33b707c2f7a9380ff29db640ce9a12e569d6f8ede0378b69ebf909ed",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "justification": "The negation encloses ∀ n τ : ℕ and both implications. For n ≥ 2 and τ ≥ Nat.clog 2 (n - 1), IsLeast requires membership and a lower bound in ℕ∞. The set ranges over every small V and every S with latency ≤ τ. Each cost is the finite embedding of its natural count. At (13, 4), 8 < 12 ≤ 16 and ↑43 < 45 violate the lower bound using the first two claims. The negation alone names no pair and does not assert failure at every pair."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "NodeComputations.ComputationStructure.complexity",
+      "kind": "junk_value_api",
+      "justification": "Nat.card counts a subtype of finite V by S.finite. The infinite-type default zero is unreachable. An empty complement genuinely contributes zero, as with the two swapped singleton outputs at n = 2."
+    },
+    {
+      "declaration": "NodeComputations.ComputationStructure.latency",
+      "kind": "junk_value_api",
+      "justification": "Injectivity bounds k + 1 by card V. For n ≥ 2 an input supplies a one-vertex path with k = 0, so sSup in ℕ is an attained maximum and cannot use the unbounded default. Empty V would give sSup ∅ = 0 and is excluded by the inputs."
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "kind": "division_operator",
+      "justification": "Both n / 2 occurrences use natural division by positive 2. For every d, 2^d ≤ ⌊n/2⌋ iff 2·2^d ≤ n. Hence discarding the remainder leaves the floor logarithm unchanged on its intended domain, including odd n."
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "kind": "junk_value_api",
+      "justification": "The base is 2. For n ≥ 3 the argument q = n / 2 is positive and 2^δ ≤ q < 2^(δ+1). At 2 the log of 1 is zero and E1 takes priority. Only n = 0, 1 use log of zero, defined as zero outside the comparison."
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "kind": "nat_truncating_sub",
+      "justification": "For n ≥ 2, 2^δ ≤ ⌊n/2⌋ < n, so n − 2^δ is positive and Nat.clog sees the ordinary difference. At 1 the difference is zero and at 0 it clips to zero. Both give Nat.clog 2 0 = 0 outside eq. (4)."
+    },
+    {
+      "declaration": "NodeComputations.not_construction_four_minimizes_complexity",
+      "kind": "nat_truncating_sub",
+      "justification": "Inside the universal proposition the premise 2 ≤ n guards n − 1, so its natural value is at least 1. The bound at n = 2 is Nat.clog 2 1 = 0, admitting τ = 0. For n = 0, 1 the implication is true regardless of truncation and cannot refute the universal."
+    },
+    {
+      "declaration": "NodeComputations.phiStep",
+      "kind": "junk_value_api",
+      "justification": "In ℕ∞ an empty candidate set has sInf = ⊤. Each smaller cost must differ from ⊤, each cast size and unit is finite, and Fin m gives a finite sum. A nonempty set therefore has an attained finite least cost by well-ordering. An impossible split cannot yield a spurious finite minimum."
+    },
+    {
+      "declaration": "NodeComputations.phiStep",
+      "kind": "nat_truncating_sub",
+      "justification": "At n = 2 E1 returns zero first. For n ≥ 3 both 3*n − 6 before embedding and n − 1 in the log, power and m tests are ordinary natural differences. Every recursive size is ≥ 2. At 0 and 1 the threshold is zero and E2 casts the clipped zero, outside the theorem domain."
+    }
+  ]
+}

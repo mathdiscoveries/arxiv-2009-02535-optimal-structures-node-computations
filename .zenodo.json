@@ -1,0 +1,55 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Counterexample to Construction 4 Optimality in Message Passing Node Computations (Lean 4 Formalization)",
+  "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization refuting Conjecture 1 / eq. (4) of He, Cai, and Zhou (arXiv:2009.02535v3; IEEE Trans. Inf. Theory 68(1):93-104, 2022) at (n, tau) = (13, 4). Proves 3 compared theorems: existence of an explicit 56-node binary DAG in S_13 with latency at most 4 and complexity 43; exact evaluation phi(13, 4) = 45 of Construction 4 matching Table I; and the refutation of eq. (4) over all structures in S_n of latency at most tau. The smaller class requiring pi(S) = ceil(log_2 n) is not settled, and no infinite family is claimed. Zero sorry outside Challenge.lean specification stubs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "message passing",
+    "information theory",
+    "directed acyclic graphs"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2009.02535",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/tit.2021.3119952",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2407.08941",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1002/cyto.a.70032",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-642-31612-8_28",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

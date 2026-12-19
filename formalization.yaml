@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Counterexample to Construction 4 Optimality in Message Passing Node Computations"
+  description: "He, Cai, and Zhou (arXiv:2009.02535v3; IEEE Trans. Inf. Theory 68(1):93-104, 2022, Conjecture 1 and eq. (4)) conjectured that Construction 4 minimizes the number of binary computation nodes over all structures S in S_n of latency at most tau for every n >= 2 and tau >= ceil(log_2(n - 1)). This pure-kernel Lean 4 formalization proves 3 compared theorems refuting Conjecture 1 at (n, tau) = (13, 4): existence of a computation structure in S_13 with latency at most 4 and complexity 43 (witnessed by a 56-node binary DAG); the exact Construction 4 value phi(13, 4) = 45 (matching Table I); and the negation of eq. (4) over all structures of latency at most tau. No theorem is proved here for the auxiliary complement-pair depth subclass pi(S) = ceil(log_2 n) or for an infinite family. https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.IT", "math.CO"]
+  msc2020: ["94B99", "05C20", "68R10"]
+
+sources:
+  - title: "Counterexample to Construction 4 Optimality in Message Passing Node Computations"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "A Class of Optimal Structures for Node Computations in Message Passing Algorithms"
+    authors:
+      - "Xuan He"
+      - "Kui Cai"
+      - "Liang Zhou"
+    id: "https://arxiv.org/abs/2009.02535"
+    type: paper
+    location: "https://arxiv.org/abs/2009.02535"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2009.02535v3 (Definitions 1-3, Constructions 1-4, eqs. (2) and (4), Table I, and Conjecture 1 p. 8). Primary source of the refuted conjecture."
+  - title: "A Class of Optimal Structures for Node Computations in Message Passing Algorithms"
+    authors:
+      - "Xuan He"
+      - "Kui Cai"
+      - "Liang Zhou"
+    id: "https://doi.org/10.1109/tit.2021.3119952"
+    type: paper
+    location: "IEEE Trans. Inf. Theory 68(1):93-104 (2022), https://doi.org/10.1109/tit.2021.3119952"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Published journal version of record (12-page PDF checked directly; matches arXiv:2009.02535v3 on Definitions 1-4, Construction 4 p. 99, Conjecture 1 / eq. (4) p. 100, and Table I p. 101 value 45)."
+  - title: "Two Classes of Optimal Multi-Input Structures for Node Computations in Message Passing Algorithms"
+    authors:
+      - "Teng Lu"
+      - "Xuan He"
+      - "Xiaohu Tang"
+    id: "https://arxiv.org/abs/2407.08941"
+    type: paper
+    location: "https://arxiv.org/abs/2407.08941"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring forward citer (arXiv:2407.08941v1, read in full): studies multi-input rooted trees and leaves complexity-latency trade-offs to future work; does not settle Conjecture 1."
+  - title: "Finding Efficient Circuits for Ensemble Computation"
+    authors:
+      - "Matti Järvisalo"
+      - "Petteri Kaski"
+      - "Mikko Koivisto"
+      - "Janne H. Korhonen"
+    id: "https://doi.org/10.1007/978-3-642-31612-8_28"
+    type: paper
+    location: "SAT 2012, LNCS 7317, pp. 369-382 (2012), https://doi.org/10.1007/978-3-642-31612-8_28"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring-field antecedent (read via Korhonen 2014 thesis reprint): SAT-based gate minimization for leave-one-out ensemble computation on 8 to 11 inputs without a latency bound (unconstrained minimum 3n - 6)."
+  - title: "Fast Monotone Summation over Disjoint Sets"
+    authors:
+      - "Petteri Kaski"
+      - "Mikko Koivisto"
+      - "Janne H. Korhonen"
+    id: "https://arxiv.org/abs/1208.0554"
+    type: paper
+    location: "arXiv:1208.0554v1 (2012), https://arxiv.org/abs/1208.0554"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring-field monotone semigroup circuit context (arXiv:1208.0554v1, Sec. 1.2 and App. A): reviews L. G. Valiant's (1986) linear-operation construction for leave-one-out disjoint summation and counts 3n - 6 binary gates for powers of two n = 2^b before generalizing to higher-dimensional (p, q)-disjoint summation (without proving an all-n lower bound; the exact all-n minimum 3n - 6 over S_n is Theorem 1 of He, Cai, and Zhou 2022)."
+  - title: "Separating OR, SUM, and XOR Circuits"
+    authors:
+      - "Magnus Find"
+      - "Mika Göös"
+      - "Matti Järvisalo"
+      - "Petteri Kaski"
+      - "Mikko Koivisto"
+      - "Janne H. Korhonen"
+    id: "https://arxiv.org/abs/1304.0513"
+    type: paper
+    location: "arXiv:1304.0513v1 (2013), https://arxiv.org/abs/1304.0513"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring-field circuit-complexity study; its Section 4 uses the Boolean complement of the identity as a tensor factor to separate SUM from OR circuit complexity, and its XOR separation uses a different, probabilistic construction."
+  - title: "A Graph-Theoretic Approach to Minimizing Union Operations for Optimal FMO Construction"
+    authors:
+      - "Ryan Kmet"
+      - "Shuchan Zhou"
+      - "David Novo"
+    id: "https://doi.org/10.1002/cyto.a.70032"
+    type: paper
+    location: "Cytometry Part A 109(6):456-459 (2026), https://doi.org/10.1002/cyto.a.70032"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring forward citer (Crossref DOI metadata and abstract verified directly: unconstrained minimum binary union DAGs with no latency bound; full journal article paywalled, not invoked as an external axiom)."
+
+related_formalizations: []
+
+status:
+  scope: "Proves all 3 compared theorems in Solution.lean and NodeComputations (3 of 3 compared declarations in comparator.json) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) across the 80 explicitly listed library theorems and lemmas in NodeComputations/Verify.lean, with zero sorry outside Challenge.lean's 3 intentional specification placeholders, zero native_decide, and standard axioms only. Refutes Conjecture 1 / eq. (4) over all structures of latency at most tau at (n, tau) = (13, 4) (43 < 45); proves no theorem for the auxiliary complement-pair depth subclass pi(S) = ceil(log_2 n) and proves no infinite family."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "ephemeral cloud build"
+      prompting_notes: "The human author built and operated the automated discovery and formalization pipeline; AI systems formalized Definitions 1-3 and Construction 4 (eq. (2)), constructed the explicit 56-node complexity-43 latency-4 binary DAG in S_13, proved the exact evaluation phi(13, 4) = 45, and derived the refutation of Conjecture 1 / eq. (4) in Lean 4."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Definitions 1-3 (Reach, IsDBT, SameSubtree, ComputationStructure, complexity, latency) and Construction 4 (complexityOptimalLatency, phiStep, phi) are mathematically equivalent to arXiv:2009.02535v3 eqs. (2) and (4) (up to zero-based indexing and additive inequality form). Eq. (4) minimizes over all S in S_n with l(S) <= tau; the auxiliary subclass with pi(S) = ceil(log_2 n) is not formalized here (our (13, 4) witness has pi = 5 > 4), and only (n, tau) = (13, 4) is formalized in Lean 4."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "Configured for local axiom checking via NodeComputations/Verify.lean (the 80 explicitly listed theorems and lemmas across the NodeComputations library modules use zero sorry, zero native_decide, and standard axioms [propext, Quot.sound, Classical.choice] only; Challenge.lean intentionally holds 3 sorry specification stubs) and Palomar Comparator (3 compared theorems; no completed Palomar mechanical report is pinned in this repository). Independent mechanical Lean checking and automated editorial review take place in the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "NodeComputations"
+  theorems:
+    - name: "exists_structure_thirteen_latency_four"
+      informal: "Existence of a finite node type V and a valid computation structure S in S_13 with latency at most 4 and complexity 43."
+    - name: "phi_thirteen_four_eq"
+      informal: "Exact value phi(13, 4) = 45 of Construction 4 (matching Table I), proved via exhaustive case-split lower bound and explicit (n_0 = 2, parts 7 and 6) upper witness."
+    - name: "not_construction_four_minimizes_complexity"
+      informal: "Refutation of Conjecture 1 / eq. (4) of arXiv:2009.02535v3: Construction 4 does not minimize complexity over all structures in S_n of latency at most tau."

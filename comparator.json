@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NodeComputations.exists_structure_thirteen_latency_four",
+    "NodeComputations.phi_thirteen_four_eq",
+    "NodeComputations.not_construction_four_minimizes_complexity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

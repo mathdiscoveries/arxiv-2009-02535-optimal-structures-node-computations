@@ -1,0 +1,302 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "edge",
+              "type": "V → V → Prop"
+            },
+            {
+              "binder": "explicit",
+              "name": "input",
+              "type": "Fin n → V"
+            },
+            {
+              "binder": "explicit",
+              "name": "output",
+              "type": "Fin n → V"
+            },
+            {
+              "binder": "explicit",
+              "name": "finite",
+              "type": "Finite V"
+            },
+            {
+              "binder": "explicit",
+              "name": "input_injective",
+              "type": "Function.Injective input"
+            },
+            {
+              "binder": "explicit",
+              "name": "output_injective",
+              "type": "Function.Injective output"
+            },
+            {
+              "binder": "explicit",
+              "name": "acyclic",
+              "type": "∀ (a : V), ¬Relation.TransGen edge a a"
+            },
+            {
+              "binder": "explicit",
+              "name": "mem_input_iff",
+              "type": "∀ (a : V), (∃ (i : Fin n), input i = a) ↔ ∀ (b : V), ¬edge b a"
+            },
+            {
+              "binder": "explicit",
+              "name": "isDBT",
+              "type": "∀ (a : V), NodeComputations.IsDBT edge a"
+            },
+            {
+              "binder": "explicit",
+              "name": "subtree_unique",
+              "type": "∀ (a b : V), NodeComputations.SameSubtree edge input a b → a = b"
+            },
+            {
+              "binder": "explicit",
+              "name": "mem_output_iff",
+              "type": "∀ (a : V), (∃ (j : Fin n), output j = a) ↔ ∀ (b : V), ¬edge a b"
+            },
+            {
+              "binder": "explicit",
+              "name": "output_leaves",
+              "type": "∀ (i j : Fin n), NodeComputations.Reach edge (input i) (output j) ↔ i ≠ j"
+            }
+          ],
+          "name": "NodeComputations.ComputationStructure.mk",
+          "type": "{n : ℕ} →\n  {V : Type} →\n    (edge : V → V → Prop) →\n      (input output : Fin n → V) →\n        Finite V →\n          Function.Injective input →\n            Function.Injective output →\n              (∀ (a : V), ¬Relation.TransGen edge a a) →\n                (∀ (a : V), (∃ (i : Fin n), input i = a) ↔ ∀ (b : V), ¬edge b a) →\n                  (∀ (a : V), NodeComputations.IsDBT edge a) →\n                    (∀ (a b : V), NodeComputations.SameSubtree edge input a b → a = b) →\n                      (∀ (a : V), (∃ (j : Fin n), output j = a) ↔ ∀ (b : V), ¬edge a b) →\n                        (∀ (i j : Fin n), NodeComputations.Reach edge (input i) (output j) ↔ i ≠ j) →\n                          NodeComputations.ComputationStructure n V"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "edge",
+          "projection": "NodeComputations.ComputationStructure.edge",
+          "type": "V → V → Prop"
+        },
+        {
+          "binder": "explicit",
+          "name": "input",
+          "projection": "NodeComputations.ComputationStructure.input",
+          "type": "Fin n → V"
+        },
+        {
+          "binder": "explicit",
+          "name": "output",
+          "projection": "NodeComputations.ComputationStructure.output",
+          "type": "Fin n → V"
+        },
+        {
+          "binder": "explicit",
+          "name": "finite",
+          "projection": "NodeComputations.ComputationStructure.finite",
+          "type": "Finite V"
+        },
+        {
+          "binder": "explicit",
+          "name": "input_injective",
+          "projection": "NodeComputations.ComputationStructure.input_injective",
+          "type": "Function.Injective input"
+        },
+        {
+          "binder": "explicit",
+          "name": "output_injective",
+          "projection": "NodeComputations.ComputationStructure.output_injective",
+          "type": "Function.Injective output"
+        },
+        {
+          "binder": "explicit",
+          "name": "acyclic",
+          "projection": "NodeComputations.ComputationStructure.acyclic",
+          "type": "∀ (a : V), ¬Relation.TransGen edge a a"
+        },
+        {
+          "binder": "explicit",
+          "name": "mem_input_iff",
+          "projection": "NodeComputations.ComputationStructure.mem_input_iff",
+          "type": "∀ (a : V), (∃ (i : Fin n), input i = a) ↔ ∀ (b : V), ¬edge b a"
+        },
+        {
+          "binder": "explicit",
+          "name": "isDBT",
+          "projection": "NodeComputations.ComputationStructure.isDBT",
+          "type": "∀ (a : V), NodeComputations.IsDBT edge a"
+        },
+        {
+          "binder": "explicit",
+          "name": "subtree_unique",
+          "projection": "NodeComputations.ComputationStructure.subtree_unique",
+          "type": "∀ (a b : V), NodeComputations.SameSubtree edge input a b → a = b"
+        },
+        {
+          "binder": "explicit",
+          "name": "mem_output_iff",
+          "projection": "NodeComputations.ComputationStructure.mem_output_iff",
+          "type": "∀ (a : V), (∃ (j : Fin n), output j = a) ↔ ∀ (b : V), ¬edge a b"
+        },
+        {
+          "binder": "explicit",
+          "name": "output_leaves",
+          "projection": "NodeComputations.ComputationStructure.output_leaves",
+          "type": "∀ (i j : Fin n), NodeComputations.Reach edge (input i) (output j) ↔ i ≠ j"
+        }
+      ],
+      "kind": "structure",
+      "name": "NodeComputations.ComputationStructure",
+      "type": "ℕ → Type → Type"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.ComputationStructure.complexity",
+      "type": "{n : ℕ} → {V : Type} → NodeComputations.ComputationStructure n V → ℕ",
+      "value": "fun {n : ℕ} {V : Type} (S : NodeComputations.ComputationStructure n V) =>\n  Nat.card { v : V // ∀ (i : Fin n), S.input i ≠ v }"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.ComputationStructure.latency",
+      "type": "{n : ℕ} → {V : Type} → NodeComputations.ComputationStructure n V → ℕ",
+      "value": "fun {n : ℕ} {V : Type} (S : NodeComputations.ComputationStructure n V) =>\n  sSup {k : ℕ | ∃ (p : Fin (k + 1) → V), Function.Injective p ∧ ∀ (i : Fin k), S.edge (p i.castSucc) (p i.succ)}"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.IsDBT",
+      "type": "{V : Type} → (V → V → Prop) → V → Prop",
+      "value": "fun {V : Type} (edge : V → V → Prop) (a : V) =>\n  (∀ (b : V), NodeComputations.Reach edge b a → b ≠ a → ∃! c : V, edge b c ∧ NodeComputations.Reach edge c a) ∧\n    ∀ (c : V),\n      NodeComputations.Reach edge c a →\n        (∀ (b : V), ¬edge b c) ∨ ∃ (u : V) (v : V), u ≠ v ∧ ∀ (b : V), edge b c ↔ b = u ∨ b = v"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.Reach",
+      "type": "{V : Type} → (V → V → Prop) → V → V → Prop",
+      "value": "fun {V : Type} (edge : V → V → Prop) (b a : V) => Relation.ReflTransGen edge b a"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.SameSubtree",
+      "type": "{n : ℕ} → {V : Type} → (V → V → Prop) → (Fin n → V) → V → V → Prop",
+      "value": "fun {n : ℕ} {V : Type} (edge : V → V → Prop) (input : Fin n → V) (a b : V) =>\n  ∃ (f : { c : V // NodeComputations.Reach edge c a } ≃ { c : V // NodeComputations.Reach edge c b }),\n    (∀ (c d : { c : V // NodeComputations.Reach edge c a }), edge ↑c ↑d ↔ edge ↑(f c) ↑(f d)) ∧\n      ∀ (c : { c : V // NodeComputations.Reach edge c a }) (i : Fin n), ↑c = input i ↔ ↑(f c) = input i",
+      "value_typed": "fun {n : ℕ} {V : Type} (edge : V → V → Prop) (input : Fin n → V) (a b : V) =>\n  ∃ (f : { c : V // NodeComputations.Reach edge c a } ≃ { c : V // NodeComputations.Reach edge c b }),\n    (∀ (c d : { c : V // NodeComputations.Reach edge c a }),\n        edge (↑c : V) (↑d : V) ↔\n          edge\n            (↑((f : { c : V // NodeComputations.Reach edge c a } → { c : V // NodeComputations.Reach edge c b }) c) : V)\n            (↑((f : { c : V // NodeComputations.Reach edge c a } → { c : V // NodeComputations.Reach edge c b }) d) :\n              V)) ∧\n      ∀ (c : { c : V // NodeComputations.Reach edge c a }) (i : Fin n),\n        (↑c : V) = input i ↔\n          (↑((f : { c : V // NodeComputations.Reach edge c a } → { c : V // NodeComputations.Reach edge c b }) c) : V) =\n            input i"
+    },
+    {
+      "kind": "def",
+      "name": "NodeComputations.complexityOptimalLatency",
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => Nat.log 2 (n / 2) + Nat.clog 2 (n - 2 ^ Nat.log 2 (n / 2))"
+    },
+    {
+      "equations": [
+        {
+          "name": "NodeComputations.phi.eq_1",
+          "statement": "∀ (n : ℕ), NodeComputations.phi n = NodeComputations.phiStep n fun (k : ℕ) (hk : k < n) => NodeComputations.phi k"
+        }
+      ],
+      "kind": "def",
+      "name": "NodeComputations.phi",
+      "type": "ℕ → ℕ → ℕ∞",
+      "value": "WellFounded.Nat.fix (motive := fun (n : ℕ) => ℕ → ℕ∞) (fun (x : ℕ) => x)\n  fun (n : ℕ) (a : (y : ℕ) → InvImage (fun (x1 x2 : ℕ) => x1 < x2) (fun (x : ℕ) => x) y n → ℕ → ℕ∞) =>\n  NodeComputations.phiStep n fun (k : ℕ) (hk : k < n) => a k ⋯"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℕ∞"
+          ],
+          "name": "NodeComputations.phiStep.eq_1",
+          "statement": "∀ (n : ℕ) (smaller : (k : ℕ) → k < n → ℕ → ℕ∞) (τ : ℕ), NodeComputations.phiStep n smaller τ = if n = 2 then 0 else if NodeComputations.complexityOptimalLatency n ≤ τ then (↑(3 * n - 6) : ℕ∞) else if τ < Nat.clog 2 (n - 1) then ⊤ else if 2 ^ τ = n - 1 then (↑(n * τ) : ℕ∞) else sInf {c : ℕ∞ | ∃ (m : ℕ) (N : Fin (m + 1) → ℕ) (t : Fin (m + 1) → ℕ) (hN : ∀ (i : Fin (m + 1)), N i < n), 1 ≤ m ∧ m ≤ n - 1 ∧ m ≤ N 0 ∧ ∑ i : Fin (m + 1), N i = n + m ∧ (∀ (i : Fin (m + 1)), 2 ≤ N i) ∧ (∀ (i : Fin (m + 1)), smaller (N i) ⋯ (t i) ≠ ⊤) ∧ (∀ (i : Fin m), Nat.clog 2 (N i.succ) + Nat.clog 2 (N 0) ≤ Nat.clog 2 n) ∧ (∀ (i : Fin m), Nat.clog 2 (N i.succ) + 1 + t 0 ≤ τ) ∧ (∀ (i : Fin m), t i.succ + 1 ≤ τ) ∧ c = smaller (N 0) ⋯ (t 0) + ∑ i : Fin m, (smaller (N i.succ) ⋯ (t i.succ) + (↑(N i.succ) : ℕ∞) + 1)}"
+        }
+      ],
+      "kind": "def",
+      "name": "NodeComputations.phiStep",
+      "type": "(n : ℕ) → ((k : ℕ) → k < n → ℕ → ℕ∞) → ℕ → ℕ∞",
+      "value": "fun (n : ℕ) (smaller : (k : ℕ) → k < n → ℕ → ℕ∞) (τ : ℕ) =>\n  if n = 2 then 0\n  else\n    if NodeComputations.complexityOptimalLatency n ≤ τ then ↑(3 * n - 6)\n    else\n      if τ < Nat.clog 2 (n - 1) then ⊤\n      else\n        if 2 ^ τ = n - 1 then ↑(n * τ)\n        else\n          sInf\n            {c : ℕ∞ |\n              ∃ (m : ℕ) (N : Fin (m + 1) → ℕ) (t : Fin (m + 1) → ℕ) (hN : ∀ (i : Fin (m + 1)), N i < n),\n                1 ≤ m ∧\n                  m ≤ n - 1 ∧\n                    m ≤ N 0 ∧\n                      ∑ i : Fin (m + 1), N i = n + m ∧\n                        (∀ (i : Fin (m + 1)), 2 ≤ N i) ∧\n                          (∀ (i : Fin (m + 1)), smaller (N i) ⋯ (t i) ≠ ⊤) ∧\n                            (∀ (i : Fin m), Nat.clog 2 (N i.succ) + Nat.clog 2 (N 0) ≤ Nat.clog 2 n) ∧\n                              (∀ (i : Fin m), Nat.clog 2 (N i.succ) + 1 + t 0 ≤ τ) ∧\n                                (∀ (i : Fin m), t i.succ + 1 ≤ τ) ∧\n                                  c =\n                                    smaller (N 0) ⋯ (t 0) +\n                                      ∑ i : Fin m, (smaller (N i.succ) ⋯ (t i.succ) + ↑(N i.succ) + 1)}",
+      "value_typed": "fun (n : ℕ) (smaller : (k : ℕ) → k < n → ℕ → ℕ∞) (τ : ℕ) =>\n  if n = 2 then 0\n  else\n    if NodeComputations.complexityOptimalLatency n ≤ τ then (↑(3 * n - 6) : ℕ∞)\n    else\n      if τ < Nat.clog 2 (n - 1) then ⊤\n      else\n        if 2 ^ τ = n - 1 then (↑(n * τ) : ℕ∞)\n        else\n          sInf\n            {c : ℕ∞ |\n              ∃ (m : ℕ) (N : Fin (m + 1) → ℕ) (t : Fin (m + 1) → ℕ) (hN : ∀ (i : Fin (m + 1)), N i < n),\n                1 ≤ m ∧\n                  m ≤ n - 1 ∧\n                    m ≤ N 0 ∧\n                      ∑ i : Fin (m + 1), N i = n + m ∧\n                        (∀ (i : Fin (m + 1)), 2 ≤ N i) ∧\n                          (∀ (i : Fin (m + 1)), smaller (N i) ⋯ (t i) ≠ ⊤) ∧\n                            (∀ (i : Fin m), Nat.clog 2 (N i.succ) + Nat.clog 2 (N 0) ≤ Nat.clog 2 n) ∧\n                              (∀ (i : Fin m), Nat.clog 2 (N i.succ) + 1 + t 0 ≤ τ) ∧\n                                (∀ (i : Fin m), t i.succ + 1 ≤ τ) ∧\n                                  c =\n                                    smaller (N 0) ⋯ (t 0) +\n                                      ∑ i : Fin m, (smaller (N i.succ) ⋯ (t i.succ) + (↑(N i.succ) : ℕ∞) + 1)}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "NodeComputations.ComputationStructure.complexity",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NodeComputations.ComputationStructure.latency",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "details": [
+        "Nat.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "NodeComputations.not_construction_four_minimizes_complexity",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "NodeComputations.phiStep",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "NodeComputations.phiStep",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "NodeComputations.exists_structure_thirteen_latency_four",
+      "statement": "∃ (V : Type) (S : NodeComputations.ComputationStructure 13 V), S.latency ≤ 4 ∧ S.complexity = 43",
+      "statement_sha256": "e2ede3f39e69cad1124554c2e1f65277c730f0f218a5f05ec8098467056f7f56"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "NodeComputations.not_construction_four_minimizes_complexity",
+      "statement": "¬∀ (n τ : ℕ), 2 ≤ n → Nat.clog 2 (n - 1) ≤ τ → IsLeast {c : ℕ∞ | ∃ (V : Type) (S : NodeComputations.ComputationStructure n V), S.latency ≤ τ ∧ c = ↑S.complexity} (NodeComputations.phi n τ)",
+      "statement_sha256": "ace95d0a33b707c2f7a9380ff29db640ce9a12e569d6f8ede0378b69ebf909ed",
+      "statement_typed": "¬∀ (n τ : ℕ), 2 ≤ n → Nat.clog 2 (n - 1) ≤ τ → IsLeast {c : ℕ∞ | ∃ (V : Type) (S : NodeComputations.ComputationStructure n V), S.latency ≤ τ ∧ c = (↑S.complexity : ℕ∞)} (NodeComputations.phi n τ)"
+    },
+    {
+      "name": "NodeComputations.phi_thirteen_four_eq",
+      "statement": "NodeComputations.phi 13 4 = 45",
+      "statement_sha256": "9b80f4d9b6a17ed0557b8c8ba3e154263685bb2f2427111b52a3c38c999d6b6b"
+    }
+  ]
+}

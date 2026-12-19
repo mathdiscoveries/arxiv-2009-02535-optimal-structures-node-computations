@@ -1,0 +1,1362 @@
+{
+  "status": "PASS",
+  "verify_file": "NodeComputations/Verify.lean",
+  "print_axioms_statements": 80,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 93,
+      "kind": "junk_value_api",
+      "declaration": "NodeComputations.ComputationStructure.complexity",
+      "api": "Nat.card",
+      "snippet": "Nat.card {v : V // ∀ i, S.input i ≠ v}",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 99,
+      "kind": "junk_value_api",
+      "declaration": "NodeComputations.ComputationStructure.latency",
+      "api": "sSup",
+      "snippet": "sSup {k : ℕ | ∃ p : Fin (k + 1) → V, Function.Injective p ∧",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "division_operator",
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "snippet": "Nat.log 2 (n / 2) + Nat.clog 2 (n - 2 ^ Nat.log 2 (n / 2))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "junk_value_api",
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "api": "Nat.log",
+      "snippet": "Nat.log 2 (n / 2) + Nat.clog 2 (n - 2 ^ Nat.log 2 (n / 2))",
+      "details": [
+        "Nat.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "nat_truncating_sub",
+      "declaration": "NodeComputations.complexityOptimalLatency",
+      "snippet": "Nat.log 2 (n / 2) + Nat.clog 2 (n - 2 ^ Nat.log 2 (n / 2))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 161,
+      "kind": "nat_truncating_sub",
+      "declaration": "NodeComputations.not_construction_four_minimizes_complexity",
+      "snippet": "¬ ∀ (n τ : ℕ), 2 ≤ n → Nat.clog 2 (n - 1) ≤ τ →",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 123,
+      "kind": "junk_value_api",
+      "declaration": "NodeComputations.phiStep",
+      "api": "sInf",
+      "snippet": "else sInf {c : ℕ∞ |",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 117,
+      "kind": "nat_truncating_sub",
+      "declaration": "NodeComputations.phiStep",
+      "snippet": "else if complexityOptimalLatency n ≤ τ then ((3 * n - 6 : ℕ) : ℕ∞)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 3,
+    "exact_lean_claims": 3,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 3,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "NodeComputations",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "NodeComputations/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "61ebdb2e2d9008edf2c76b7fb85ac81c77fe3f4eb61d00adf07349607969e974",
+  "per_file_sha256": {
+    "NodeComputations.lean": "ea8d0aa9d2f61bd1d5e87d115b452c800b0a7b0292e97c4f476423df80c6de3c",
+    "NodeComputations/Counterexample13.lean": "c1a07d8ae29ccf7aa8ac554971451c5708c010bafb147505d6888314290ba38a",
+    "NodeComputations/Defs.lean": "b441c06fa7deedbc694b25cf5685860906480c3846660150d3da527caaa8c7df",
+    "NodeComputations/PhiBound.lean": "449eb50e798ebf10bc84dc079c94bb4f0f0d9561a6e811a346c82643dceff8a3",
+    "NodeComputations/Sanity.lean": "2af5dd3fcea17864b41c635fe2bf316e245fa8db2106898661f46e28abc082d0",
+    "NodeComputations/Structure3.lean": "fb61c283a3359c394cdc9b2b4183726cd77d258d3d75f0601151bfee9a329e00",
+    "NodeComputations/Verify.lean": "7057d3c5eff51b37dbd5181612449ba38c1826b887a693efaeb46c860cba196e"
+  },
+  "inputs_sha256": {
+    "NodeComputations/Verify.lean": "7057d3c5eff51b37dbd5181612449ba38c1826b887a693efaeb46c860cba196e",
+    "NodeComputations.lean": "ea8d0aa9d2f61bd1d5e87d115b452c800b0a7b0292e97c4f476423df80c6de3c",
+    "NodeComputations/Counterexample13.lean": "c1a07d8ae29ccf7aa8ac554971451c5708c010bafb147505d6888314290ba38a",
+    "NodeComputations/Defs.lean": "b441c06fa7deedbc694b25cf5685860906480c3846660150d3da527caaa8c7df",
+    "NodeComputations/PhiBound.lean": "449eb50e798ebf10bc84dc079c94bb4f0f0d9561a6e811a346c82643dceff8a3",
+    "NodeComputations/Structure3.lean": "fb61c283a3359c394cdc9b2b4183726cd77d258d3d75f0601151bfee9a329e00",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "733a057886f6041e3b4ac1da415ee6c5c7b3333f0e7617b14edb421c6dea24b9"
+  },
+  "per_file_code_signatures": {
+    "NodeComputations.lean": {
+      "code_sha256": "157716fefa24b2923f1dba4d45add451821987e34e91b1d2c9d418049800ed4d",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/Counterexample13.lean": {
+      "code_sha256": "5dcc89c1e1b49aabcf784df6776e34320379a88ce1c46f526d0fd4c2507739d3",
+      "code_lines": 655,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          650,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/Defs.lean": {
+      "code_sha256": "cdc1944036a23f1df23d7034df7e4f462f3c187ddc2b48bba9f1947a73a61197",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/PhiBound.lean": {
+      "code_sha256": "b17edf7f60b01a9dc7d7b48d0fcf7edbf02dd76878226f9027d8743a6a7c19e8",
+      "code_lines": 478,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          356,
+          false,
+          "mod_doc"
+        ],
+        [
+          453,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "mod_doc"
+        ],
+        [
+          471,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/Sanity.lean": {
+      "code_sha256": "a1b0629bcb72e316c597f0062d1ff5142c2ed3b337edb2022e72ee566be25383",
+      "code_lines": 109,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/Structure3.lean": {
+      "code_sha256": "8e8caac2517ee1849c7d1dcabe59d2f3eb4ca26ec471efbcf736082c75e34988",
+      "code_lines": 186,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "NodeComputations/Verify.lean": {
+      "code_sha256": "12b60fd3387dc0471bae0368564e97fdecb4a14612a2e5e2d082a82b4bb8f230",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "733a057886f6041e3b4ac1da415ee6c5c7b3333f0e7617b14edb421c6dea24b9",
+    "lakefile.toml": "08dff77455fd9f0a458ac286b750fb50f79f9d5dfaaf084d50109e5a899d3833"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "NodeComputations.Sanity.neg_phi_thirteen_four_ne_43",
+      "NodeComputations.Sanity.witness_sanity_phi_two",
+      "NodeComputations.Sanity.neg_single_child_not_isDBT",
+      "NodeComputations.Sanity.neg_phiStep_three_ne_zero",
+      "NodeComputations.Sanity.neg_phi_below_min_latency",
+      "NodeComputations.Sanity.neg_complexityOptimalLatency_thirteen_ne_4",
+      "NodeComputations.Sanity.spec_phi_recursive_values",
+      "NodeComputations.Sanity.neg_distinct_inputs_not_sameSubtree",
+      "NodeComputations.Sanity.spec_structure13_beats_phi",
+      "NodeComputations.Sanity.witness_phi_thirteen_four_eq",
+      "NodeComputations.Sanity.neg_structure13_self_unreachable",
+      "NodeComputations.Sanity.witness_exists_structure_thirteen_latency_four",
+      "NodeComputations.Sanity.pos_structure13_reach_distinct",
+      "NodeComputations.Sanity.neg_structure13_no_edge_into_input",
+      "NodeComputations.Sanity.pos_structure3_isDBT_output",
+      "NodeComputations.Sanity.spec_phi_small_values",
+      "NodeComputations.Sanity.spec_structure3_properties",
+      "NodeComputations.Sanity.neg_structure13_latency_ne_5",
+      "NodeComputations.Sanity.witness_not_construction_four_minimizes_complexity",
+      "NodeComputations.Sanity.pos_phiStep_two",
+      "NodeComputations.Sanity.witness_sanity_three_inputs",
+      "NodeComputations.Sanity.pos_structure3_sameSubtree_refl",
+      "NodeComputations.Sanity.neg_structure13_complexity_ne_45",
+      "NodeComputations.Sanity.spec_complexityOptimalLatency_values"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 15,
+    "negative_tests": 9,
+    "errors": []
+  },
+  "declarations_verified": 80,
+  "axioms_stdout_sha256": "8c644f199bb70ad91ad27f30fdc5c9404662a21e22031e42474813c53712ff0d",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "NodeComputations.reach3_iff": "∀ (a b : Prod Bool (Fin 3)),   Iff (NodeComputations.Reach NodeComputations.edge3 a b) (Or (Eq a b) (NodeComputations.edge3 a b))",
+      "NodeComputations.transGen3": "∀ {a b : Prod Bool (Fin 3)},   Relation.TransGen NodeComputations.edge3 a b → And (Eq a.fst Bool.false) (Eq b.fst Bool.true)",
+      "NodeComputations.acyclic3": "∀ (a : Prod Bool (Fin 3)), Not (Relation.TransGen NodeComputations.edge3 a a)",
+      "NodeComputations.leaves3_aux": "∀ (i j : Fin 3),   Iff     (Or (Eq { fst := Bool.false, snd := i } { fst := Bool.true, snd := j })       (NodeComputations.edge3 { fst := Bool.false, snd := i } { fst := Bool.true, snd := j }))     (Ne i j)",
+      "NodeComputations.subtree3_aux": "∀ (x : Bool) (j : Fin 3) (y : Bool) (k : Fin 3),   (∀ (i : Fin 3),       Iff         (Or (Eq { fst := Bool.false, snd := i } { fst := x, snd := j })           (NodeComputations.edge3 { fst := Bool.false, snd := i } { fst := x, snd := j }))         (Or (Eq { fst := Bool.false, snd := i } { fst := y, snd := k })           (NodeComputations.edge3 { fst := Bool.false, snd := i } { fst := y, snd := k }))) →     Eq { fst := x, snd := j } { fst := y, snd := k }",
+      "NodeComputations.level13_le_four": "∀ (v : Fin 56), instLENat.le (NodeComputations.level13 v) 4",
+      "NodeComputations.clog_pos_fin": "∀ (k : Fin 13), instLENat.le 2 k.val → instLENat.le 1 (Nat.clog 2 k.val)",
+      "NodeComputations.clog_pred_ge_two_fin": "∀ (k : Fin 13), instLENat.le 4 k.val → instLENat.le 2 (Nat.clog 2 (instHSub.hSub k.val 1))",
+      "NodeComputations.clog_pred_ge_three_fin": "∀ (k : Fin 13), instLENat.le 6 k.val → instLENat.le 3 (Nat.clog 2 (instHSub.hSub k.val 1))",
+      "NodeComputations.le_two_of_clog_le_one_fin": "∀ (k : Fin 13), instLENat.le (Nat.clog 2 k.val) 1 → instLENat.le k.val 2",
+      "NodeComputations.le_four_of_clog_le_two_fin": "∀ (k : Fin 13), instLENat.le (Nat.clog 2 k.val) 2 → instLENat.le k.val 4",
+      "NodeComputations.le_eight_of_clog_le_three_fin": "∀ (k : Fin 13), instLENat.le (Nat.clog 2 k.val) 3 → instLENat.le k.val 8",
+      "NodeComputations.phi_eq": "∀ (n : Nat), Eq (NodeComputations.phi n) (NodeComputations.phiStep n fun k x => NodeComputations.phi k)",
+      "NodeComputations.sanity_phi_two": "∀ (τ : Nat), Eq (NodeComputations.phi 2 τ) 0",
+      "NodeComputations.input3_aux": "∀ (x : Bool) (k : Fin 3),   Iff (Exists fun i => Eq { fst := Bool.false, snd := i } { fst := x, snd := k })     (∀ (y : Bool) (l : Fin 3), Not (NodeComputations.edge3 { fst := y, snd := l } { fst := x, snd := k }))",
+      "NodeComputations.output3_aux": "∀ (x : Bool) (k : Fin 3),   Iff (Exists fun j => Eq { fst := Bool.true, snd := j } { fst := x, snd := k })     (∀ (y : Bool) (l : Fin 3), Not (NodeComputations.edge3 { fst := x, snd := k } { fst := y, snd := l }))",
+      "NodeComputations.children3_aux": "∀ (j : Fin 3) (x : Bool) (k : Fin 3),   Iff (NodeComputations.edge3 { fst := x, snd := k } { fst := Bool.true, snd := j })     (Or (Eq { fst := x, snd := k } { fst := Bool.false, snd := instHAdd.hAdd j 1 })       (Eq { fst := x, snd := k } { fst := Bool.false, snd := instHAdd.hAdd j 2 }))",
+      "NodeComputations.children3_ne": "∀ (j : Fin 3), Ne { fst := Bool.false, snd := instHAdd.hAdd j 1 } { fst := Bool.false, snd := instHAdd.hAdd j 2 }",
+      "NodeComputations.children3": "∀ (c : Prod Bool (Fin 3)),   Or (∀ (b : Prod Bool (Fin 3)), Not (NodeComputations.edge3 b c))     (Exists fun u =>       Exists fun v => And (Ne u v) (∀ (b : Prod Bool (Fin 3)), Iff (NodeComputations.edge3 b c) (Or (Eq b u) (Eq b v))))",
+      "NodeComputations.isDBT3": "∀ (a : Prod Bool (Fin 3)), NodeComputations.IsDBT NodeComputations.edge3 a",
+      "NodeComputations.subtree3": "∀ (a b : Prod Bool (Fin 3)),   NodeComputations.SameSubtree NodeComputations.edge3 (fun i => { fst := Bool.false, snd := i }) a b → Eq a b",
+      "NodeComputations.complexity3": "Eq NodeComputations.structure3.complexity 3",
+      "NodeComputations.latency3": "instLENat.le NodeComputations.structure3.latency 1",
+      "NodeComputations.sanity_three_inputs": "Exists fun V => Exists fun S => And (instLENat.le S.latency 1) (Eq S.complexity 3)",
+      "NodeComputations.children13_none_iff": "∀ (v : Fin 56), Iff (Eq (NodeComputations.children13 v) Option.none) (instLTNat.lt v.val 13)",
+      "NodeComputations.children13_ok_true": "∀ (v : Fin 56), Eq (NodeComputations.children13_ok v) Bool.true",
+      "NodeComputations.children13_props": "∀ (v : Fin 56),   NodeComputations.edge13.match_1 (fun x => Prop) (NodeComputations.children13 v) (fun _ => True) fun a b =>     And (Ne a b)       (And (instLTNat.lt (NodeComputations.level13 a) (NodeComputations.level13 v))         (And (instLTNat.lt (NodeComputations.level13 b) (NodeComputations.level13 v))           (And (instLTNat.lt a.val 43)             (And (instLTNat.lt b.val 43)               (And (Eq (instHAndOfAndOp.hAnd (NodeComputations.leaves13 a) (NodeComputations.leaves13 b)) 0)                 (Eq (instHOrOfOrOp.hOr (NodeComputations.leaves13 a) (NodeComputations.leaves13 b))                   (NodeComputations.leaves13 v)))))))",
+      "NodeComputations.leaves13_lt_pow": "∀ (v : Fin 56), instLTNat.lt (NodeComputations.leaves13 v) (instHPow.hPow 2 13)",
+      "NodeComputations.leaves13_input": "∀ (i : Fin 13), Eq (NodeComputations.leaves13 (NodeComputations.input13 i)) (instHPow.hPow 2 i.val)",
+      "NodeComputations.leaves13_output_testBit": "∀ (i j : Fin 13), Iff (Eq ((NodeComputations.leaves13 (NodeComputations.output13 j)).testBit i.val) Bool.true) (Ne i j)",
+      "NodeComputations.outWitness13_spec": "∀ (v : Fin 56), instLTNat.lt v.val 43 → NodeComputations.edge13 v (NodeComputations.outWitness13 v)",
+      "NodeComputations.sortedNode13_rankOf13": "∀ (v : Fin 56), Eq (NodeComputations.sortedNode13 (NodeComputations.rankOf13 v)) v",
+      "NodeComputations.leaves13_sorted_step": "∀ (i : Fin 55),   instLTNat.lt (NodeComputations.leaves13 (NodeComputations.sortedNode13 i.castSucc))     (NodeComputations.leaves13 (NodeComputations.sortedNode13 i.succ))",
+      "NodeComputations.leaves13_sorted_strictMono": "StrictMono fun i => NodeComputations.leaves13 (NodeComputations.sortedNode13 i)",
+      "NodeComputations.leaves13_injective": "Function.Injective NodeComputations.leaves13",
+      "NodeComputations.edge13_level": "∀ {u v : Fin 56}, NodeComputations.edge13 u v → instLTNat.lt (NodeComputations.level13 u) (NodeComputations.level13 v)",
+      "NodeComputations.transGen13_level": "∀ {u v : Fin 56},   Relation.TransGen NodeComputations.edge13 u v → instLTNat.lt (NodeComputations.level13 u) (NodeComputations.level13 v)",
+      "NodeComputations.reach13_level": "∀ {u v : Fin 56},   NodeComputations.Reach NodeComputations.edge13 u v →     instLENat.le (NodeComputations.level13 u) (NodeComputations.level13 v)",
+      "NodeComputations.acyclic13": "∀ (a : Fin 56), Not (Relation.TransGen NodeComputations.edge13 a a)",
+      "NodeComputations.edge13_testBit": "∀ {u v : Fin 56},   NodeComputations.edge13 u v →     ∀ (k : Nat),       Eq ((NodeComputations.leaves13 u).testBit k) Bool.true → Eq ((NodeComputations.leaves13 v).testBit k) Bool.true",
+      "NodeComputations.reach13_testBit": "∀ {u v : Fin 56},   NodeComputations.Reach NodeComputations.edge13 u v →     ∀ (k : Nat),       Eq ((NodeComputations.leaves13 u).testBit k) Bool.true → Eq ((NodeComputations.leaves13 v).testBit k) Bool.true",
+      "NodeComputations.exists_leaf_bit13": "∀ (m : Nat) (v : Fin 56),   instLENat.le (NodeComputations.level13 v) m →     Exists fun i => Eq ((NodeComputations.leaves13 v).testBit i.val) Bool.true",
+      "NodeComputations.reach_of_testBit13": "∀ (m : Nat) (v : Fin 56) (i : Fin 13),   instLENat.le (NodeComputations.level13 v) m →     Eq ((NodeComputations.leaves13 v).testBit i.val) Bool.true →       NodeComputations.Reach NodeComputations.edge13 (NodeComputations.input13 i) v",
+      "NodeComputations.reach13_input_iff": "∀ (i : Fin 13) (v : Fin 56),   Iff (NodeComputations.Reach NodeComputations.edge13 (NodeComputations.input13 i) v)     (Eq ((NodeComputations.leaves13 v).testBit i.val) Bool.true)",
+      "NodeComputations.not_reach_both_disjoint": "∀ {x a b : Fin 56},   Eq (instHAndOfAndOp.hAnd (NodeComputations.leaves13 a) (NodeComputations.leaves13 b)) 0 →     NodeComputations.Reach NodeComputations.edge13 x a → NodeComputations.Reach NodeComputations.edge13 x b → False",
+      "NodeComputations.reach13_split": "∀ {b a u w : Fin 56},   Eq (NodeComputations.children13 a) (Option.some { fst := u, snd := w }) →     NodeComputations.Reach NodeComputations.edge13 b a →       Ne b a →         Or (NodeComputations.Reach NodeComputations.edge13 b u) (NodeComputations.Reach NodeComputations.edge13 b w)",
+      "NodeComputations.isDBT13_unique_parent": "∀ (m : Nat) (a : Fin 56),   instLENat.le (NodeComputations.level13 a) m →     ∀ (b : Fin 56),       NodeComputations.Reach NodeComputations.edge13 b a →         Ne b a →           ExistsUnique fun c => And (NodeComputations.edge13 b c) (NodeComputations.Reach NodeComputations.edge13 c a)",
+      "NodeComputations.isDBT13": "∀ (a : Fin 56), NodeComputations.IsDBT NodeComputations.edge13 a",
+      "NodeComputations.subtree13": "∀ (a b : Fin 56), NodeComputations.SameSubtree NodeComputations.edge13 NodeComputations.input13 a b → Eq a b",
+      "NodeComputations.mem_input13_iff": "∀ (a : Fin 56),   Iff (Exists fun i => Eq (NodeComputations.input13 i) a) (∀ (b : Fin 56), Not (NodeComputations.edge13 b a))",
+      "NodeComputations.mem_output13_iff": "∀ (a : Fin 56),   Iff (Exists fun j => Eq (NodeComputations.output13 j) a) (∀ (b : Fin 56), Not (NodeComputations.edge13 a b))",
+      "NodeComputations.complexity13": "Eq NodeComputations.structure13.complexity 43",
+      "NodeComputations.latency13": "instLENat.le NodeComputations.structure13.latency 4",
+      "NodeComputations.exists_structure_thirteen_latency_four": "Exists fun V => Exists fun S => And (instLENat.le S.latency 4) (Eq S.complexity 43)",
+      "NodeComputations.clog_pos_of_ge_two": "∀ {k : Nat}, instLENat.le 2 k → instLENat.le k 12 → instLENat.le 1 (Nat.clog 2 k)",
+      "NodeComputations.clog_pred_ge_two": "∀ {k : Nat}, instLENat.le 4 k → instLENat.le k 12 → instLENat.le 2 (Nat.clog 2 (instHSub.hSub k 1))",
+      "NodeComputations.clog_pred_ge_three": "∀ {k : Nat}, instLENat.le 6 k → instLENat.le k 12 → instLENat.le 3 (Nat.clog 2 (instHSub.hSub k 1))",
+      "NodeComputations.le_two_of_clog_le_one": "∀ {k : Nat}, instLENat.le k 12 → instLENat.le (Nat.clog 2 k) 1 → instLENat.le k 2",
+      "NodeComputations.le_four_of_clog_le_two": "∀ {k : Nat}, instLENat.le k 12 → instLENat.le (Nat.clog 2 k) 2 → instLENat.le k 4",
+      "NodeComputations.le_eight_of_clog_le_three": "∀ {k : Nat}, instLENat.le k 12 → instLENat.le (Nat.clog 2 k) 3 → instLENat.le k 8",
+      "NodeComputations.clog_le_opt_fin": "∀ (k : Fin 13),   instLENat.le 3 k.val →     instLENat.le (Nat.clog 2 (instHSub.hSub k.val 1)) (NodeComputations.complexityOptimalLatency k.val)",
+      "NodeComputations.phi_lt_clog_eq_top": "∀ (n t : Nat),   instLENat.le 3 n →     instLENat.le n 12 → instLTNat.lt t (Nat.clog 2 (instHSub.hSub n 1)) → Eq (NodeComputations.phi n t) instTopENat.top",
+      "NodeComputations.fin_sum_le_mul": "∀ (m B : Nat) (f : Fin m → Nat),   (∀ (i : Fin m), instLENat.le (f i) B) → instLENat.le (Finset.univ.sum fun i => f i) (instHMul.hMul B m)",
+      "NodeComputations.enat_add_pair_ge": "∀ (a b a0 c1 c2 : Nat) {x y : ENat},   instLEENat.le a.cast x →     instLEENat.le b.cast y →       instLENat.le a0 (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd a c1) 1) (instHAdd.hAdd (instHAdd.hAdd b c2) 1)) →         instLEENat.le a0.cast           (instHAdd.hAdd 0             (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd x c1.cast) 1) (instHAdd.hAdd (instHAdd.hAdd y c2.cast) 1)))",
+      "NodeComputations.phi_three_ge": "∀ (t : Nat), instLEENat.le 3 (NodeComputations.phi 3 t)",
+      "NodeComputations.phi_four_ge": "∀ (t : Nat), instLEENat.le 6 (NodeComputations.phi 4 t)",
+      "NodeComputations.phi_five_ge": "∀ (t : Nat), instLEENat.le 9 (NodeComputations.phi 5 t)",
+      "NodeComputations.phi_six_ge": "∀ (t : Nat), instLEENat.le 12 (NodeComputations.phi 6 t)",
+      "NodeComputations.phi_seven_ge": "∀ (t : Nat), instLENat.le t 3 → instLEENat.le 18 (NodeComputations.phi 7 t)",
+      "NodeComputations.phi_eight_ge": "∀ (t : Nat), instLENat.le t 3 → instLEENat.le 22 (NodeComputations.phi 8 t)",
+      "NodeComputations.phi_thirteen_four_ge": "instLEENat.le 45 (NodeComputations.phi 13 4)",
+      "NodeComputations.phi_three_one_eq": "Eq (NodeComputations.phi 3 1) 3",
+      "NodeComputations.phi_four_two_eq": "Eq (NodeComputations.phi 4 2) 6",
+      "NodeComputations.phi_six_three_eq": "Eq (NodeComputations.phi 6 3) 12",
+      "NodeComputations.phi_seven_three_le": "instLEENat.le (NodeComputations.phi 7 3) 18",
+      "NodeComputations.phi_seven_three_eq": "Eq (NodeComputations.phi 7 3) 18",
+      "NodeComputations.phi_thirteen_four_le": "instLEENat.le (NodeComputations.phi 13 4) 45",
+      "NodeComputations.phi_thirteen_four_eq": "Eq (NodeComputations.phi 13 4) 45",
+      "NodeComputations.not_construction_four_minimizes_complexity_of_witness": "∀ (V : Type) (S : NodeComputations.ComputationStructure 13 V),   instLENat.le S.latency 4 →     Eq S.complexity 43 →       instLEENat.le 45 (NodeComputations.phi 13 4) →         Not           (∀ (n τ : Nat),             instLENat.le 2 n →               instLENat.le (Nat.clog 2 (instHSub.hSub n 1)) τ →                 IsLeast                   (Set.ofPred fun c =>                     Exists fun V => Exists fun S => And (instLENat.le S.latency τ) (Eq c S.complexity.cast))                   (NodeComputations.phi n τ))",
+      "NodeComputations.not_construction_four_minimizes_complexity": "Not   (∀ (n τ : Nat),     instLENat.le 2 n →       instLENat.le (Nat.clog 2 (instHSub.hSub n 1)) τ →         IsLeast           (Set.ofPred fun c => Exists fun V => Exists fun S => And (instLENat.le S.latency τ) (Eq c S.complexity.cast))           (NodeComputations.phi n τ))"
+    },
+    "verify_axiom_queries_count": 80,
+    "trusted_definition_surface": [
+      "NodeComputations.ComputationStructure (NodeComputations.Defs)",
+      "NodeComputations.ComputationStructure.complexity (NodeComputations.Defs)",
+      "NodeComputations.ComputationStructure.edge (NodeComputations.Defs)",
+      "NodeComputations.ComputationStructure.input (NodeComputations.Defs)",
+      "NodeComputations.ComputationStructure.latency (NodeComputations.Defs)",
+      "NodeComputations.ComputationStructure.mk (NodeComputations.Defs)",
+      "NodeComputations.IsDBT (NodeComputations.Defs)",
+      "NodeComputations.Reach (NodeComputations.Defs)",
+      "NodeComputations.SameSubtree (NodeComputations.Defs)",
+      "NodeComputations.children13 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_10 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_12 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_14 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_16 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_18 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_20 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_22 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_24 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_26 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_28 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_30 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_32 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_34 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_36 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_38 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_4 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_40 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_42 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_44 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_46 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_48 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_50 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_52 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_54 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_56 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_58 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_6 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_60 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_62 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_64 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_66 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_68 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_70 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_72 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_74 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_76 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_78 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_8 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_80 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_82 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_84 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_86 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13._proof_88 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13.match_1 (NodeComputations.Counterexample13)",
+      "NodeComputations.children13_ok (NodeComputations.Counterexample13)",
+      "NodeComputations.complexityOptimalLatency (NodeComputations.Defs)",
+      "NodeComputations.edge13 (NodeComputations.Counterexample13)",
+      "NodeComputations.edge13.match_1 (NodeComputations.Counterexample13)",
+      "NodeComputations.edge3 (NodeComputations.Structure3)",
+      "NodeComputations.input13 (NodeComputations.Counterexample13)",
+      "NodeComputations.input13._proof_2 (NodeComputations.Counterexample13)",
+      "NodeComputations.leaves13 (NodeComputations.Counterexample13)",
+      "NodeComputations.leaves13.match_1 (NodeComputations.Counterexample13)",
+      "NodeComputations.level13 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_10 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_12 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_14 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_16 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_18 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_20 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_22 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_24 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_26 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_4 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_6 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13._proof_8 (NodeComputations.Counterexample13)",
+      "NodeComputations.outWitness13.match_1 (NodeComputations.Counterexample13)",
+      "NodeComputations.output13 (NodeComputations.Counterexample13)",
+      "NodeComputations.output13._proof_2 (NodeComputations.Counterexample13)",
+      "NodeComputations.phi (NodeComputations.Defs)",
+      "NodeComputations.phi._proof_1 (NodeComputations.Defs)",
+      "NodeComputations.phiStep (NodeComputations.Defs)",
+      "NodeComputations.phiStep._proof_1 (NodeComputations.Defs)",
+      "NodeComputations.phiStep._proof_2 (NodeComputations.Defs)",
+      "NodeComputations.phiStep._proof_3 (NodeComputations.Defs)",
+      "NodeComputations.rankOf13 (NodeComputations.Counterexample13)",
+      "NodeComputations.sortedNode13 (NodeComputations.Counterexample13)",
+      "NodeComputations.sortedNode13._proof_2 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure13 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure13._proof_1 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure13._proof_3 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure13._proof_4 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure13._proof_5 (NodeComputations.Counterexample13)",
+      "NodeComputations.structure3 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_1 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_2 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_3 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_4 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_5 (NodeComputations.Structure3)",
+      "NodeComputations.structure3._proof_6 (NodeComputations.Structure3)"
+    ],
+    "custom_definition_count": 101,
+    "spec_comparator_checked": 15,
+    "spec_comparator_theorems_checked": 3,
+    "spec_comparator_definitions_checked": 12,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "NodeComputations.exists_structure_thirteen_latency_four": "∃ (V : Type) (S : NodeComputations.ComputationStructure 13 V), S.latency ≤ 4 ∧ S.complexity = 43",
+      "NodeComputations.phi_thirteen_four_eq": "NodeComputations.phi 13 4 = 45",
+      "NodeComputations.not_construction_four_minimizes_complexity": "¬∀ (n τ : ℕ), 2 ≤ n → Nat.clog 2 (n - 1) ≤ τ → IsLeast {c : ℕ∞ | ∃ (V : Type) (S : NodeComputations.ComputationStructure n V), S.latency ≤ τ ∧ c = ↑S.complexity} (NodeComputations.phi n τ)"
+    },
+    "statement_sha256": {
+      "NodeComputations.exists_structure_thirteen_latency_four": "e2ede3f39e69cad1124554c2e1f65277c730f0f218a5f05ec8098467056f7f56",
+      "NodeComputations.phi_thirteen_four_eq": "9b80f4d9b6a17ed0557b8c8ba3e154263685bb2f2427111b52a3c38c999d6b6b",
+      "NodeComputations.not_construction_four_minimizes_complexity": "ace95d0a33b707c2f7a9380ff29db640ce9a12e569d6f8ede0378b69ebf909ed"
+    },
+    "binders": {
+      "NodeComputations.exists_structure_thirteen_latency_four": 0,
+      "NodeComputations.phi_thirteen_four_eq": 0,
+      "NodeComputations.not_construction_four_minimizes_complexity": 0
+    },
+    "witness_coverage": {
+      "NodeComputations.exists_structure_thirteen_latency_four": "inapplicable",
+      "NodeComputations.phi_thirteen_four_eq": "inapplicable",
+      "NodeComputations.not_construction_four_minimizes_complexity": "inapplicable"
+    },
+    "nonvacuity": {
+      "NodeComputations.exists_structure_thirteen_latency_four": "True",
+      "NodeComputations.phi_thirteen_four_eq": "True",
+      "NodeComputations.not_construction_four_minimizes_complexity": "True"
+    },
+    "witnesses": {
+      "NodeComputations.exists_structure_thirteen_latency_four": [],
+      "NodeComputations.not_construction_four_minimizes_complexity": [],
+      "NodeComputations.phi_thirteen_four_eq": []
+    },
+    "surface": [
+      "NodeComputations.ComputationStructure.complexity",
+      "NodeComputations.ComputationStructure",
+      "NodeComputations.ComputationStructure.mk",
+      "NodeComputations.Reach",
+      "NodeComputations.SameSubtree",
+      "NodeComputations.IsDBT",
+      "NodeComputations.ComputationStructure.latency",
+      "NodeComputations.phi",
+      "NodeComputations.phiStep",
+      "NodeComputations.complexityOptimalLatency"
+    ],
+    "domain_model_surface": [
+      "NodeComputations.ComputationStructure.complexity",
+      "NodeComputations.ComputationStructure",
+      "NodeComputations.Reach",
+      "NodeComputations.SameSubtree",
+      "NodeComputations.IsDBT",
+      "NodeComputations.ComputationStructure.latency",
+      "NodeComputations.phi",
+      "NodeComputations.phiStep",
+      "NodeComputations.complexityOptimalLatency"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NodeComputations.ComputationStructure.complexity",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NodeComputations.ComputationStructure.latency",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "NodeComputations.complexityOptimalLatency",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NodeComputations.complexityOptimalLatency",
+        "details": [
+          "Nat.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "NodeComputations.complexityOptimalLatency",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "NodeComputations.not_construction_four_minimizes_complexity",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "NodeComputations.phiStep",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "NodeComputations.phiStep",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.neg_phi_thirteen_four_ne_43",
+        "statement": "NodeComputations.phi 13 4 ≠ 43"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.witness_sanity_phi_two",
+        "statement": "∃ (τ : ℕ), NodeComputations.phi 2 τ = 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.IsDBT"
+        ],
+        "name": "NodeComputations.Sanity.neg_single_child_not_isDBT",
+        "statement": "¬NodeComputations.IsDBT (fun (a b : Bool) => a = false ∧ b = true) true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.phiStep",
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.neg_phiStep_three_ne_zero",
+        "statement": "NodeComputations.phiStep 3 (fun (k : ℕ) (x : k < 3) => NodeComputations.phi k) 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.neg_phi_below_min_latency",
+        "statement": "NodeComputations.phi 7 2 = ⊤"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.complexityOptimalLatency"
+        ],
+        "name": "NodeComputations.Sanity.neg_complexityOptimalLatency_thirteen_ne_4",
+        "statement": "NodeComputations.complexityOptimalLatency 13 ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.spec_phi_recursive_values",
+        "statement": "NodeComputations.phi 7 3 = 18 ∧ NodeComputations.phi 13 4 = 45"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.SameSubtree",
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure3",
+          "NodeComputations.ComputationStructure.input"
+        ],
+        "name": "NodeComputations.Sanity.neg_distinct_inputs_not_sameSubtree",
+        "statement": "¬NodeComputations.SameSubtree NodeComputations.structure3.edge NodeComputations.structure3.input (NodeComputations.structure3.input 0) (NodeComputations.structure3.input 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.ComputationStructure.complexity",
+          "NodeComputations.structure13",
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.spec_structure13_beats_phi",
+        "statement": "NodeComputations.structure13.complexity = 43 ∧ NodeComputations.structure13.latency ≤ 4 ∧ ↑NodeComputations.structure13.complexity < NodeComputations.phi 13 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.witness_phi_thirteen_four_eq",
+        "statement": "∃ (c : ℕ∞), NodeComputations.phi 13 4 = c ∧ c = 45"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.Reach",
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure13",
+          "NodeComputations.ComputationStructure.input",
+          "NodeComputations.ComputationStructure.output"
+        ],
+        "name": "NodeComputations.Sanity.neg_structure13_self_unreachable",
+        "statement": "∀ (i : Fin 13), ¬NodeComputations.Reach NodeComputations.structure13.edge (NodeComputations.structure13.input i) (NodeComputations.structure13.output i)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.ComputationStructure",
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.ComputationStructure.complexity"
+        ],
+        "name": "NodeComputations.Sanity.witness_exists_structure_thirteen_latency_four",
+        "statement": "∃ (V : Type) (S : NodeComputations.ComputationStructure 13 V), S.latency ≤ 4 ∧ S.complexity = 43"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.Reach",
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure13",
+          "NodeComputations.ComputationStructure.input",
+          "NodeComputations.ComputationStructure.output"
+        ],
+        "name": "NodeComputations.Sanity.pos_structure13_reach_distinct",
+        "statement": "NodeComputations.Reach NodeComputations.structure13.edge (NodeComputations.structure13.input 0) (NodeComputations.structure13.output 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure13",
+          "NodeComputations.ComputationStructure.input"
+        ],
+        "name": "NodeComputations.Sanity.neg_structure13_no_edge_into_input",
+        "statement": "∀ (i : Fin 13) (b : Fin 56), ¬NodeComputations.structure13.edge b (NodeComputations.structure13.input i)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.IsDBT",
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure3",
+          "NodeComputations.ComputationStructure.output"
+        ],
+        "name": "NodeComputations.Sanity.pos_structure3_isDBT_output",
+        "statement": "NodeComputations.IsDBT NodeComputations.structure3.edge (NodeComputations.structure3.output 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.spec_phi_small_values",
+        "statement": "NodeComputations.phi 2 4 = 0 ∧ NodeComputations.phi 3 1 = 3 ∧ NodeComputations.phi 6 3 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.ComputationStructure.complexity",
+          "NodeComputations.structure3",
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.ComputationStructure.input",
+          "NodeComputations.ComputationStructure.output"
+        ],
+        "name": "NodeComputations.Sanity.spec_structure3_properties",
+        "statement": "NodeComputations.structure3.complexity = 3 ∧ NodeComputations.structure3.latency ≤ 1 ∧ NodeComputations.structure3.input 0 ≠ NodeComputations.structure3.output 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.structure13"
+        ],
+        "name": "NodeComputations.Sanity.neg_structure13_latency_ne_5",
+        "statement": "NodeComputations.structure13.latency ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.ComputationStructure",
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.ComputationStructure.complexity",
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.witness_not_construction_four_minimizes_complexity",
+        "statement": "∃ (n : ℕ) (τ : ℕ), 2 ≤ n ∧ Nat.clog 2 (n - 1) ≤ τ ∧ ∃ (V : Type) (S : NodeComputations.ComputationStructure n V), S.latency ≤ τ ∧ ↑S.complexity < NodeComputations.phi n τ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.phiStep",
+          "NodeComputations.phi"
+        ],
+        "name": "NodeComputations.Sanity.pos_phiStep_two",
+        "statement": "NodeComputations.phiStep 2 (fun (k : ℕ) (x : k < 2) => NodeComputations.phi k) 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.ComputationStructure",
+          "NodeComputations.ComputationStructure.latency",
+          "NodeComputations.ComputationStructure.complexity"
+        ],
+        "name": "NodeComputations.Sanity.witness_sanity_three_inputs",
+        "statement": "∃ (V : Type) (S : NodeComputations.ComputationStructure 3 V), S.latency ≤ 1 ∧ S.complexity = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.SameSubtree",
+          "NodeComputations.ComputationStructure.edge",
+          "NodeComputations.structure3",
+          "NodeComputations.ComputationStructure.input"
+        ],
+        "name": "NodeComputations.Sanity.pos_structure3_sameSubtree_refl",
+        "statement": "NodeComputations.SameSubtree NodeComputations.structure3.edge NodeComputations.structure3.input (NodeComputations.structure3.input 0) (NodeComputations.structure3.input 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "NodeComputations.ComputationStructure.complexity",
+          "NodeComputations.structure13"
+        ],
+        "name": "NodeComputations.Sanity.neg_structure13_complexity_ne_45",
+        "statement": "NodeComputations.structure13.complexity ≠ 45"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "NodeComputations.complexityOptimalLatency"
+        ],
+        "name": "NodeComputations.Sanity.spec_complexityOptimalLatency_values",
+        "statement": "NodeComputations.complexityOptimalLatency 3 = 1 ∧ NodeComputations.complexityOptimalLatency 4 = 2 ∧ NodeComputations.complexityOptimalLatency 6 = 3 ∧ NodeComputations.complexityOptimalLatency 7 = 4 ∧ NodeComputations.complexityOptimalLatency 13 = 6"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "NodeComputations.Sanity.neg_phi_below_min_latency",
+        "NodeComputations.Sanity.pos_phiStep_two",
+        "NodeComputations.Sanity.pos_structure13_reach_distinct",
+        "NodeComputations.Sanity.pos_structure3_isDBT_output",
+        "NodeComputations.Sanity.pos_structure3_sameSubtree_refl",
+        "NodeComputations.Sanity.spec_complexityOptimalLatency_values",
+        "NodeComputations.Sanity.spec_phi_recursive_values",
+        "NodeComputations.Sanity.spec_phi_small_values",
+        "NodeComputations.Sanity.spec_structure13_beats_phi",
+        "NodeComputations.Sanity.spec_structure3_properties",
+        "NodeComputations.Sanity.witness_exists_structure_thirteen_latency_four",
+        "NodeComputations.Sanity.witness_not_construction_four_minimizes_complexity",
+        "NodeComputations.Sanity.witness_phi_thirteen_four_eq",
+        "NodeComputations.Sanity.witness_sanity_phi_two",
+        "NodeComputations.Sanity.witness_sanity_three_inputs"
+      ],
+      "negative": [
+        "NodeComputations.Sanity.neg_complexityOptimalLatency_thirteen_ne_4",
+        "NodeComputations.Sanity.neg_distinct_inputs_not_sameSubtree",
+        "NodeComputations.Sanity.neg_phiStep_three_ne_zero",
+        "NodeComputations.Sanity.neg_phi_thirteen_four_ne_43",
+        "NodeComputations.Sanity.neg_single_child_not_isDBT",
+        "NodeComputations.Sanity.neg_structure13_complexity_ne_45",
+        "NodeComputations.Sanity.neg_structure13_latency_ne_5",
+        "NodeComputations.Sanity.neg_structure13_no_edge_into_input",
+        "NodeComputations.Sanity.neg_structure13_self_unreachable"
+      ]
+    }
+  }
+}
