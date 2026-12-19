@@ -141,9 +141,9 @@ termination_by n
 decreasing_by exact hk
 
 /-- Theorem 1 (Explicit `(13, 4)` counterexample structure): `𝒮_13` contains an explicit
-56-node binary DAG with latency at most `4` and complexity `43`. (This graph has
-second depth parameter `π(S) = 5 > ⌈log₂ 13⌉ = 4`, so it settles eq. (4) over all
-structures of latency at most `τ`, not the smaller class with `π(S) = ⌈log₂ n⌉`.) -/
+56-node binary DAG with latency at most `4` and complexity `43`. (Eq. (4) minimizes
+over all structures of latency at most `τ`; this theorem does not formalize or settle
+the smaller class with `π(S) = ⌈log₂ n⌉`.) -/
 theorem exists_structure_thirteen_latency_four :
     ∃ (V : Type) (S : ComputationStructure 13 V),
       S.latency ≤ 4 ∧ S.complexity = 43 := by

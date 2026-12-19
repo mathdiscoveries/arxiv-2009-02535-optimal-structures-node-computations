@@ -11,6 +11,158 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "3e39a80b2f3c0c318860f65079190adecdac3f6e5c63d4b64a51734f8c7e8121",
+      "source_lines": 166,
+      "reader_sha256": "3e39a80b2f3c0c318860f65079190adecdac3f6e5c63d4b64a51734f8c7e8121",
+      "reader_lines": 166,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d641fb098a56b5b88552a36375e6b955f2c8ceed11f6dc4d6ccdf0d9d0965c05",
+      "dossier_code_sha256": "9bc482ee34244cdb21074083ac358054af7f583a8db192d0fd35ab52b648ecee",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "NodeComputations/fidelity.json",
       "source_sha256": "a731d5bc6941f4158a2450264f4cb05daac6aec96e2d7930074423c453c4a84b",
       "source_lines": 237,
@@ -20,25 +172,25 @@
     },
     {
       "path": "NodeComputations/receipt.json",
-      "source_sha256": "dc00a02c981320d367cf1dd0b35d2cab7c0600d7e287c4d899874a1797f329c6",
-      "source_lines": 1587,
-      "reader_sha256": "ca01e2187f80aade52aa68c2b1720074e3e3073d1b9824e040701add28a32414",
-      "reader_lines": 1362,
+      "source_sha256": "40bd05626108f1e0cf577303608123c98a1521a810dc4f671f4266547d22c01e",
+      "source_lines": 1584,
+      "reader_sha256": "dac2542be977929f00f6d224c4dae79fc9584d97ae01873e21180daebf469eed",
+      "reader_lines": 1361,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "09b389c8da1ac50d813bb4d5393cd8631d8986ccf12606a6c2e470e0df1b44a2",
+      "source_sha256": "fdad5547371d7b1456944bae7bdc7bba63d059eb3bdd8201a3c193e9604a4348",
       "source_lines": 45,
-      "reader_sha256": "13fcd09fb1c3fd4298c397309457b2939e580ffbf37fc7ae95b9b5499f813d5d",
+      "reader_sha256": "068b681cde3f470367ec617d7a6cb7fa46280f796a183d43139999dd7c3b031c",
       "reader_lines": 47,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "50c790a6d9260ed29fd09f74ea6fd26a97bb53adbf1dfb1c63de713a063af5ba",
+      "source_sha256": "27bf6c0c53f350452b7dff174f67a738a5239aeebf08f950ea00b957a890d926",
       "source_lines": 147,
-      "reader_sha256": "309d9b16a41b3b25adf72db177decd5e240bdc14cef6375d150c968b56cc520e",
+      "reader_sha256": "7cee07d9bf5e8235115d48a6863e66b7b7660606309bbb3e78467f18f35374e9",
       "reader_lines": 147,
       "summary": "standalone reader metadata export"
     }

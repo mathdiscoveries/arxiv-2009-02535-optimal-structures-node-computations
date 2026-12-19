@@ -26,7 +26,7 @@ lake env lean NodeComputations/Sanity.lean
 
 ## Scope, Modeling Conventions & Caveats
 
-- Eq. (4) minimizes over all structures `S ∈ 𝒮_n` with latency `l(S) ≤ τ`. Our `(13, 4)` witness `structure13` has `π = 5 > ⌈log₂ 13⌉ = 4`, so these three theorems do not formalize or settle the auxiliary subclass with `π(S) = ⌈log₂ n⌉` at `(13, 4)`.
+- Eq. (4) minimizes over all structures `S ∈ 𝒮_n` with latency `l(S) ≤ τ`. These three theorems do not formalize or settle the auxiliary subclass with `π(S) = ⌈log₂ n⌉`.
 - Only `(n, τ) = (13, 4)` (`43 < 45`) is proved in Lean 4; no infinite family is claimed.
 - **Modeling conventions:** `ComputationStructure n V` encodes `𝒮_n` on a finite node type `V` (`S.finite`), so `S.complexity` (`Nat.card`) is exact cardinality and `S.latency` (`sSup`) is the attained maximum simple-path length. `complexityOptimalLatency n` matches Theorem 4's `d_n^min - 1` for all `n ≥ 3` (totalized for `n < 3`, where `phiStep` handles `n = 2` via `(E1)` and eq. (4) quantifies over `n ≥ 2`). `exists_structure_thirteen_latency_four` is scoped to existence of a structure in `𝒮_13` with latency `≤ 4` and complexity `43`, witnessed in the proof by `structure13`.
 
