@@ -163,26 +163,178 @@
       ]
     },
     {
+      "path": "NodeComputations/Sanity.lean",
+      "source_sha256": "af4c8d13916b29be6ce7b55d5d6990f4e2f86733402df1a203c161ae1fcd7d10",
+      "source_lines": 183,
+      "reader_sha256": "af4c8d13916b29be6ce7b55d5d6990f4e2f86733402df1a203c161ae1fcd7d10",
+      "reader_lines": 183,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2af5dd3fcea17864b41c635fe2bf316e245fa8db2106898661f46e28abc082d0",
+      "dossier_code_sha256": "a1b0629bcb72e316c597f0062d1ff5142c2ed3b337edb2022e72ee566be25383",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "NodeComputations/fidelity.json",
       "source_sha256": "a731d5bc6941f4158a2450264f4cb05daac6aec96e2d7930074423c453c4a84b",
       "source_lines": 237,
-      "reader_sha256": "451cc01dd4a630fa6754aa5cd48e644cca38f091f7c268ee67e5f30f12f6c955",
-      "reader_lines": 201,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "9515a2dc1e8c02de2eecea6ddbf3a6b91f5ebdfeeb420488e85c014968bfe651",
+      "reader_lines": 202,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "NodeComputations/receipt.json",
-      "source_sha256": "40bd05626108f1e0cf577303608123c98a1521a810dc4f671f4266547d22c01e",
-      "source_lines": 1584,
-      "reader_sha256": "dac2542be977929f00f6d224c4dae79fc9584d97ae01873e21180daebf469eed",
-      "reader_lines": 1361,
+      "source_sha256": "74d1729dac3ecf01730a9ac979166f14210ed34bb796c641b69b683caea3dd2b",
+      "source_lines": 1597,
+      "reader_sha256": "9dbc8017c957dabd615e1f9cbb624f919a7edb2b7f61eb4b320b11832902d015",
+      "reader_lines": 1362,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "fdad5547371d7b1456944bae7bdc7bba63d059eb3bdd8201a3c193e9604a4348",
+      "source_sha256": "29edc0714f5fa2a126db22056909f98b1050867306baa6b8577f68f4614f3154",
       "source_lines": 45,
-      "reader_sha256": "068b681cde3f470367ec617d7a6cb7fa46280f796a183d43139999dd7c3b031c",
+      "reader_sha256": "5b01689cd00b497540013bfb18bfb5bc37e819aaa273fe6cfc270283dd3272ae",
       "reader_lines": 47,
       "summary": "reader checksum note added"
     },

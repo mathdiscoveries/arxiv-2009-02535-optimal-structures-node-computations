@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "NodeComputations",
   "spec_module": "Challenge",
-  "sources_sha256": "61ebdb2e2d9008edf2c76b7fb85ac81c77fe3f4eb61d00adf07349607969e974",
+  "sources_sha256": "3a11fe8c8fe47e35774dcf83c6543aa29acd535654cbdaa52d5d942abed0b24e",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "info-coding",
@@ -197,5 +197,6 @@
       "kind": "nat_truncating_sub",
       "justification": "At n = 2 E1 returns zero first. For n ≥ 3 both 3*n − 6 before embedding and n − 1 in the log, power and m tests are ordinary natural differences. Every recursive size is ≥ 2. At 0 and 1 the threshold is zero and E2 casts the clipped zero, outside the theorem domain."
     }
-  ]
+  ],
+  "shipped_source_files": 7
 }

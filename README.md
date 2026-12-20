@@ -12,7 +12,7 @@ Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization refuting Conjec
 - `NodeComputations/Structure3.lean` — Supporting recursion unfolding `phi_eq`, base case `sanity_phi_two` (`φ(2, τ) = 0`), and the 3-input Fig. 3(a) baseline structure `structure3` (`sanity_three_inputs`).
 - `NodeComputations/Counterexample13.lean` — Explicit 56-node binary DAG `structure13 ∈ 𝒮_13` with 13 inputs, 43 computation nodes (`complexity = 43`), and latency at most `4` (`exists_structure_thirteen_latency_four`).
 - `NodeComputations/PhiBound.lean` — Exhaustive lower bound `45 ≤ φ(13, 4)`, exact upper witness (`n₀ = 2, τ₀ = 0`, parts `7` and `6`) establishing `phi_thirteen_four_eq` (`φ(13, 4) = 45`), and refutation `not_construction_four_minimizes_complexity`.
-- `NodeComputations/Sanity.lean` — Hypothesis-satisfiability witnesses, concrete evaluations, and negative/boundary checks against specification identifiers.
+- `NodeComputations/Sanity.lean` — Conclusion-instantiation checks for the 3 closed compared theorems (plus 2 supporting checks), concrete evaluations, and negative/boundary checks against specification identifiers.
 - `NodeComputations/Verify.lean` — Explicit `#print axioms` audit for the **80 explicitly listed library theorems and lemmas** across the `NodeComputations` proof modules.
 - `Solution.lean` & `comparator.json` — Palomar comparator entrypoint exporting all 3 compared theorems (`propext`, `Classical.choice`, `Quot.sound` only).
 

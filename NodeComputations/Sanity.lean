@@ -8,10 +8,10 @@ module
 public import NodeComputations
 
 /-!
-# Sanity, Hypothesis-Satisfiability, and Boundary Tests
+# Sanity, Conclusion-Instantiation, and Boundary Tests
 
 Executable specification checks for `NodeComputations`:
-1. Hypothesis-satisfiability witnesses for the 3 compared theorems (plus supporting checks for `sanity_phi_two` and `sanity_three_inputs`).
+1. Conclusion-instantiation and non-vacuity checks for the 3 closed compared theorems (plus supporting checks for `sanity_phi_two` and `sanity_three_inputs`).
 2. Concrete affirmative evaluations of `complexityOptimalLatency`, `phi`, `structure3`,
    and `structure13`.
 3. Concrete negative / boundary tests confirming non-degeneracy of `IsDBT`, `SameSubtree`,
@@ -22,29 +22,29 @@ Executable specification checks for `NodeComputations`:
 
 namespace NodeComputations.Sanity
 
-/-! ## Hypothesis-Satisfiability Witnesses -/
+/-! ## Conclusion-Instantiation and Non-Vacuity Checks -/
 
-/-- Hypothesis-satisfiability witness for `sanity_phi_two`: `φ(2, τ) = 0` is inhabited. -/
+/-- Instantiation check for `sanity_phi_two`: `φ(2, τ) = 0` at `τ = 0`. -/
 theorem witness_sanity_phi_two : ∃ τ : ℕ, phi 2 τ = 0 :=
   ⟨0, sanity_phi_two 0⟩
 
-/-- Hypothesis-satisfiability witness for `sanity_three_inputs`. -/
+/-- Conclusion-instantiation check for the closed supporting theorem `sanity_three_inputs`. -/
 theorem witness_sanity_three_inputs :
     ∃ (V : Type) (S : ComputationStructure 3 V),
       ComputationStructure.latency S ≤ 1 ∧ ComputationStructure.complexity S = 3 :=
   sanity_three_inputs
 
-/-- Hypothesis-satisfiability witness for `exists_structure_thirteen_latency_four`. -/
+/-- Conclusion-instantiation check for the closed compared theorem `exists_structure_thirteen_latency_four`. -/
 theorem witness_exists_structure_thirteen_latency_four :
     ∃ (V : Type) (S : ComputationStructure 13 V),
       ComputationStructure.latency S ≤ 4 ∧ ComputationStructure.complexity S = 43 :=
   exists_structure_thirteen_latency_four
 
-/-- Hypothesis-satisfiability witness for `phi_thirteen_four_eq`. -/
+/-- Conclusion-instantiation check for the closed compared theorem `phi_thirteen_four_eq`. -/
 theorem witness_phi_thirteen_four_eq : ∃ c : ℕ∞, phi 13 4 = c ∧ c = 45 :=
   ⟨45, phi_thirteen_four_eq, rfl⟩
 
-/-- Hypothesis-satisfiability witness for `not_construction_four_minimizes_complexity`. -/
+/-- Concrete witness check for the closed compared theorem `not_construction_four_minimizes_complexity`. -/
 theorem witness_not_construction_four_minimizes_complexity :
     ∃ (n τ : ℕ), 2 ≤ n ∧ Nat.clog 2 (n - 1) ≤ τ ∧
       ∃ (V : Type) (S : ComputationStructure n V),
