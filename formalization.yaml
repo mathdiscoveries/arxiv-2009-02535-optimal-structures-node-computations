@@ -18,12 +18,12 @@ sources:
   - title: "Counterexample to Construction 4 Optimality in Message Passing Node Computations"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
+    id: "https://doi.org/10.5281/zenodo.25467689"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
+    location: "https://doi.org/10.5281/zenodo.25467689"
     relationship: other
     author_endorsement: participated
-    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations."
   - title: "A Class of Optimal Structures for Node Computations in Message Passing Algorithms"
     authors:
       - "Xuan He"
