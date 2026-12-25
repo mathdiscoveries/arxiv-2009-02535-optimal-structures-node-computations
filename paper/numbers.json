@@ -1,0 +1,465 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "s13_total_nodes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_complexity_43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_latency_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_distinct_masks_56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_subtrees_isdbt_56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_pi_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_trivial_complement_pairs_only",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_witness_path_len_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_gate_partition_sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s13_all_mutations_rejected",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dp_matches_direct_recursion_all_cells",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dmin_13_is_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dmin_7_is_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dmin_6_is_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unconstrained_min_13_is_33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_7_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_7_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_8_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_8_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_9_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_13_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_13_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_13_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_17_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_25_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table1_phi_32_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "splits_7_3_unique_min_18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "splits_8_3_unique_min_22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "splits_13_4_two_unordered_splits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "strict_gap_13_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "total_levels_sum_56",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "n_max_dp",
+      "note": "input_param: DP upper input size for Table I cross-check",
+      "raw": "32"
+    },
+    {
+      "key": "tau_max_dp",
+      "note": "input_param: DP upper latency bound for Table I cross-check",
+      "raw": "8"
+    },
+    {
+      "key": "tau_target",
+      "note": "input_param: Target latency bound tau",
+      "raw": "4"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "phi_base_table": "$2$ & $0$ & $0$ & $0$ & Case (E1) \\\\\n$3$ & $1$ & $1$ & $3$ & Case (E2), $3n-6=3$ \\\\\n$4$ & $2$ & $2$ & $6$ & Case (E2), $3n-6=6$ \\\\\n$5$ & $2$ & $3$ & $10\\ (9\\text{ at }\\tau\\ge 3)$ & (E4) at $\\tau=2$; (E2) at $\\tau\\ge 3$ \\\\\n$6$ & $3$ & $3$ & $12$ & Case (E2), $3n-6=12$ \\\\\n$7$ & $3$ & $4$ & $18\\ (15\\text{ at }\\tau\\ge 4)$ & (E5) split $\\{3,4\\}$ at $\\tau=3$ \\\\\n$8$ & $3$ & $4$ & $22\\ (18\\text{ at }\\tau\\ge 4)$ & (E5) split $\\{4,4\\}$ at $\\tau=3$ \\\\\n$13$ & $4$ & $6$ & $45\\ (36\\text{ at }\\tau=5;\\;33\\text{ at }\\tau\\ge 6)$ & (E5) splits $\\{6,7\\}\\mapsto 45$, $\\{5,8\\}\\mapsto 46$ \\\\",
+    "s13_level_table": "$0$ & $x_0,\\dots,x_{11},\\; z:=x_{12}$ & $13$ & Inputs (indegree $0$) \\\\\n$1$ & $u_b=(x_{4b},x_{4b+1}),\\; v_b=(x_{4b+2},x_{4b+3})$ & $6$ & Intra-block pairs ($2$ per block) \\\\\n$2$ & $P_b=(u_b,v_b),\\; u_b^+=(u_b,z),\\; v_b^+=(z,v_b)$ & $9$ & Block products $B_b$ and shared-$z$ triples \\\\\n$3$ & $L_{b,0},\\dots,L_{b,3}$ ($4$/block); $Q_{01},Q_{02},Q_{12}$ & $15$ & Block leave-one-outs ($B_b\\setminus\\{x\\}\\cup\\{z\\}$) and $8$-leaf pairs \\\\\n$4$ & $y_{4b+r}=(Q_{\\{0,1,2\\}\\setminus\\{b\\}},L_{b,r}),\\; y_{12}=(Q_{01},P_2)$ & $13$ & Leave-one-out outputs $X\\setminus\\{x_j\\}$ \\\\"
+  },
+  "values": {
+    "dmin_13": {
+      "auxiliary": false,
+      "key": "dmin_13",
+      "note": "Complexity-optimal latency d_13^min - 1",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "dp_cells_verified": {
+      "auxiliary": false,
+      "key": "dp_cells_verified",
+      "note": "Grid cells cross-checked between Algorithm 1 DP and direct recursion",
+      "ratio": null,
+      "raw": "279",
+      "tex": "279",
+      "word": "two hundred seventy-nine"
+    },
+    "gap_13_4": {
+      "auxiliary": false,
+      "key": "gap_13_4",
+      "note": "Complexity gap phi(13, 4) - c(S_13)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "n_max_dp": {
+      "auxiliary": false,
+      "key": "n_max_dp",
+      "note": "input_param: DP upper input size for Table I cross-check",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "n_target": {
+      "auxiliary": false,
+      "key": "n_target",
+      "note": "Target input size n",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "num_checks": {
+      "auxiliary": false,
+      "key": "num_checks",
+      "note": "Total hermetic assertions in compute.py",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    },
+    "phi_13_4": {
+      "auxiliary": false,
+      "key": "phi_13_4",
+      "note": "Construction 4 value phi(13, 4)",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "phi_13_5": {
+      "auxiliary": false,
+      "key": "phi_13_5",
+      "note": "Construction 4 value phi(13, 5)",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "phi_13_6": {
+      "auxiliary": false,
+      "key": "phi_13_6",
+      "note": "Construction 4 value phi(13, 6)",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "phi_25_5": {
+      "auxiliary": true,
+      "key": "phi_25_5",
+      "note": "Construction 4 value phi(25, 5)",
+      "ratio": null,
+      "raw": "108",
+      "tex": "108",
+      "word": "one hundred eight"
+    },
+    "phi_5_2": {
+      "auxiliary": false,
+      "key": "phi_5_2",
+      "note": "Construction 4 value phi(5, 2)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "phi_5_3": {
+      "auxiliary": false,
+      "key": "phi_5_3",
+      "note": "Construction 4 value phi(5, 3)",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "phi_6_3": {
+      "auxiliary": false,
+      "key": "phi_6_3",
+      "note": "Construction 4 value phi(6, 3)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "phi_7_3": {
+      "auxiliary": false,
+      "key": "phi_7_3",
+      "note": "Construction 4 value phi(7, 3)",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "phi_8_3": {
+      "auxiliary": false,
+      "key": "phi_8_3",
+      "note": "Construction 4 value phi(8, 3)",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "s13_block_gates": {
+      "auxiliary": false,
+      "key": "s13_block_gates",
+      "note": "Gates across 3 block gadgets",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "s13_cost": {
+      "auxiliary": false,
+      "key": "s13_cost",
+      "note": "Computation nodes c(S_13)",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "s13_inter_gates": {
+      "auxiliary": false,
+      "key": "s13_inter_gates",
+      "note": "Inter-block pair product gates",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "s13_latency": {
+      "auxiliary": false,
+      "key": "s13_latency",
+      "note": "Attained latency l(S_13)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "s13_mutations": {
+      "auxiliary": false,
+      "key": "s13_mutations",
+      "note": "Negative single-gate mutations rejected",
+      "ratio": null,
+      "raw": "86",
+      "tex": "86",
+      "word": "eighty-six"
+    },
+    "s13_nodes": {
+      "auxiliary": false,
+      "key": "s13_nodes",
+      "note": "Total vertices in S_13",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "s13_out_gates": {
+      "auxiliary": false,
+      "key": "s13_out_gates",
+      "note": "Level-4 output gates",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "s13_pi": {
+      "auxiliary": false,
+      "key": "s13_pi",
+      "note": "Second depth parameter pi(S_13)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "split_5_8_cost": {
+      "auxiliary": false,
+      "key": "split_5_8_cost",
+      "note": "(E5) split {5, 8} total cost at (13, 4)",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "split_6_7_cost": {
+      "auxiliary": false,
+      "key": "split_6_7_cost",
+      "note": "(E5) split {6, 7} total cost at (13, 4)",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "table1_spot_count": {
+      "auxiliary": false,
+      "key": "table1_spot_count",
+      "note": "Number of Table I entries cross-checked",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "tau_max_dp": {
+      "auxiliary": false,
+      "key": "tau_max_dp",
+      "note": "input_param: DP upper latency bound for Table I cross-check",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "tau_target": {
+      "auxiliary": false,
+      "key": "tau_target",
+      "note": "input_param: Target latency bound tau",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    }
+  }
+}
