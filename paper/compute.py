@@ -10,9 +10,9 @@ Verifies:
 2. Exact Construction 4 complexity phi(n, tau) via two independent engines:
    (a) Algorithm 1 4D dynamic programming from arXiv:2009.02535v3 Section VI,
    and (b) a standalone memoized direct-recursion evaluator implementing
-   Definition 2 branches (E1)-(E5) with zero shared state. Verifies exact
+   Definition 5 (Construction 4, cases (E1)-(E5)) with zero shared state. Verifies exact
    cell-by-cell agreement across all 279 grid pairs (2 <= n <= 32,
-   0 <= tau <= 8), reproduces Table I of He, Cai, and Zhou (2022), and
+   0 <= tau <= 8), checks 17 entries of Table I of He, Cai, and Zhou (2022), and
    exhaustively enumerates admissible (E5) splits at (7, 3), (8, 3), and
    (13, 4) using the direct-recursion evaluator alone.
 """
@@ -272,7 +272,8 @@ def _min_partition_cost(
 
 @lru_cache(maxsize=None)
 def phi_direct(n: int, tau: int) -> int | None:
-    """Standalone recursive evaluator of Definition 2 (E1)-(E5), zero DP state."""
+    """Standalone recursive evaluator of Definition 5 (Construction 4, cases
+    (E1)-(E5)), zero DP state."""
     if n == 2:
         return 0
     if tau >= complexity_optimal_latency(n):
