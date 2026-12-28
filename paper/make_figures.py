@@ -171,7 +171,7 @@ def make_hero(out_path: Path) -> None:
     cats = ['$S_{13}$\n(ours)',
             '(E5) $\\{6,7\\}$\n(min, $n_0=2$)',
             '(E5) $\\{5,8\\}$\n(min, $n_0=2$)',
-            '$n_0\\in\\{3,4,5\\}$\n(all splits)']
+            '$n_0\\geq 3$\n(all splits)']
     vals = [43, 45, 46, 0]
     colors = [CRIMSON, NAVY, '#3B6EA5', '#CBD5E1']
     ax.bar(range(4), vals, width=0.58, color=colors,
@@ -183,7 +183,7 @@ def make_hero(out_path: Path) -> None:
             fontweight='bold', color=NAVY)
     ax.text(2, 46.35, '46', ha='center', va='bottom', fontsize=9.1,
             color='#1E3A5F', fontweight='bold')
-    draw_box(ax, 2.54, 38.8, 0.92, 5.4, 'Infeasible\n(Eq. 2\npruned)',
+    draw_box(ax, 2.54, 38.8, 0.92, 5.4, 'Infeasible\nunder\n(E5)',
              fc=LIGHT_RED, ec=CRIMSON, tc=CRIMSON, fs=7.7, bold=True)
     ax.set_xlim(-0.55, 3.65)
     ax.set_xticks(range(4))
