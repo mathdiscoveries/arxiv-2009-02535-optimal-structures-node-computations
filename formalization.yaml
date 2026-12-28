@@ -105,6 +105,31 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Neighbouring forward citer (Crossref DOI metadata and abstract verified directly: unconstrained minimum binary union DAGs with no latency bound; full journal article paywalled, not invoked as an external axiom)."
+  - title: "Mutual Information-Maximizing Quantized Belief Propagation Decoding of Regular LDPC Codes"
+    authors:
+      - "Xuan He"
+      - "Kui Cai"
+      - "Zhen Mei"
+      - "Peng Kang"
+      - "Xiaohu Tang"
+    id: "arXiv:1904.06666"
+    type: paper
+    location: "https://arxiv.org/abs/1904.06666"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Design and Evaluation of Information Bottleneck LDPC Decoders for Digital Signal Processors"
+    authors:
+      - "Jan LEWANDOWSKY"
+      - "Gerhard BAUCH"
+      - "Matthias TSCHAUNER"
+      - "Peter OPPERMANN"
+    id: "doi:10.1587/transcom.2018tti0001"
+    type: paper
+    location: "https://doi.org/10.1587/transcom.2018tti0001"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
