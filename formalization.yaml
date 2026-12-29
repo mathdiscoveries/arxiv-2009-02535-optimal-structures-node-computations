@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25467689"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations."
+    note: "The companion paper presents the results formalized by exists_structure_thirteen_latency_four, phi_thirteen_four_eq, and not_construction_four_minimizes_complexity. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations."
   - title: "A Class of Optimal Structures for Node Computations in Message Passing Algorithms"
     authors:
       - "Xuan He"
@@ -31,21 +31,10 @@ sources:
       - "Liang Zhou"
     id: "https://arxiv.org/abs/2009.02535"
     type: paper
-    location: "https://arxiv.org/abs/2009.02535"
-    relationship: background
+    location: "https://arxiv.org/abs/2009.02535 (journal version at https://doi.org/10.1109/tit.2021.3119952)"
+    relationship: formalizes
     author_endorsement: not-contacted
-    note: "arXiv:2009.02535v3 (Definitions 1-3, Constructions 1-4, eqs. (2) and (4), Table I, and Conjecture 1 p. 8). Primary source of the refuted conjecture."
-  - title: "A Class of Optimal Structures for Node Computations in Message Passing Algorithms"
-    authors:
-      - "Xuan He"
-      - "Kui Cai"
-      - "Liang Zhou"
-    id: "https://doi.org/10.1109/tit.2021.3119952"
-    type: paper
-    location: "IEEE Trans. Inf. Theory 68(1):93-104 (2022), https://doi.org/10.1109/tit.2021.3119952"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Published journal version of record (12-page PDF checked directly; matches arXiv:2009.02535v3 on Definitions 1-4, Construction 4 p. 99, Conjecture 1 / eq. (4) p. 100, and Table I p. 101 value 45)."
+    note: "arXiv:2009.02535v3 (Definitions 1-3, Constructions 1-4, eqs. (2) and (4), Table I, and Conjecture 1 p. 8). The paper shows in Table I that Construction 4 gives φ(13, 4) = 45. The Lean theorem phi_thirteen_four_eq formalizes this entry. The lemmas phi_three_one_eq, phi_four_two_eq, phi_six_three_eq, and phi_seven_three_eq formalize four other Table I entries. The definition structure3 models the three-input forward-backward structure in Fig. 3(a) and supplies the witness for sanity_three_inputs. The witness structure13 for exists_structure_thirteen_latency_four adapts the construction by combining three nine-gate S_{5,3} subgraphs. The paper also poses Conjecture 1. The Lean theorem not_construction_four_minimizes_complexity formalizes the companion paper’s refutation. The published version in IEEE Trans. Inf. Theory 68(1):93-104 (2022), https://doi.org/10.1109/tit.2021.3119952, was checked directly and matches the preprint on Definitions 1-4, Construction 4 p. 99, Conjecture 1 / eq. (4) p. 100, and Table I p. 101 value 45."
   - title: "Two Classes of Optimal Multi-Input Structures for Node Computations in Message Passing Algorithms"
     authors:
       - "Teng Lu"
@@ -134,7 +123,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Proves all 3 compared theorems in Solution.lean and NodeComputations (3 of 3 compared declarations in comparator.json) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) across the 80 explicitly listed library theorems and lemmas in NodeComputations/Verify.lean, with zero sorry outside Challenge.lean's 3 intentional specification placeholders, zero native_decide, and standard axioms only. Refutes Conjecture 1 / eq. (4) over all structures of latency at most tau at (n, tau) = (13, 4) (43 < 45); proves no theorem for the auxiliary complement-pair depth subclass pi(S) = ceil(log_2 n) and proves no infinite family."
+  scope: "Proves all 3 compared theorems in Solution.lean and NodeComputations (3 of 3 compared declarations in comparator.json) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) across the 80 explicitly listed library theorems and lemmas in NodeComputations/Verify.lean, with zero sorry outside Challenge.lean's 3 intentional specification placeholders, zero native_decide, and standard axioms only. Refutes Conjecture 1 / eq. (4) over all structures of latency at most tau at (n, tau) = (13, 4) (43 < 45); proves no theorem for the auxiliary complement-pair depth subclass pi(S) = ceil(log_2 n) and proves no infinite family. NodeComputations/Verify.lean lists the axioms of 80 declarations; 24 theorems in NodeComputations/Sanity.lean are tests outside that list."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]

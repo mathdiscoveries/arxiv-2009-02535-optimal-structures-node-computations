@@ -92,8 +92,9 @@ noncomputable def ComputationStructure.complexity {n : ℕ} {V : Type}
     (S : ComputationStructure n V) : ℕ :=
   Nat.card {v : V // ∀ i, S.input i ≠ v}
 
-/-- The latency `l(S)`: the length of a longest simple path. The lengths are
-bounded because `V` is finite, so the supremum is a maximum. -/
+/-- The latency `l(S)` is the supremum of the lengths of simple directed paths.
+These lengths are bounded because `V` is finite. When `V` is nonempty (in particular
+when `n ≥ 1`), a path of length zero exists, so the supremum is a maximum. -/
 noncomputable def ComputationStructure.latency {n : ℕ} {V : Type}
     (S : ComputationStructure n V) : ℕ :=
   sSup {k : ℕ | ∃ p : Fin (k + 1) → V, Function.Injective p ∧

@@ -65,7 +65,9 @@ theorem spec_complexityOptimalLatency_values :
     complexityOptimalLatency 13 = 6 := by
   decide
 
-/-- Construction 4 base cases `(E1)` and `(E2)` agree with Table I at `(2, 4)`, `(3, 1)`, `(6, 3)`. -/
+/-- Construction 4 cases `(E1)` and `(E2)` give `0`, `3`, and `12` at `(2, 4)`, `(3, 1)`,
+and `(6, 3)`, respectively. The first value follows from `φ(2, τ) = 0` for all `τ`.
+The other two match Table I. -/
 theorem spec_phi_small_values :
     phi 2 4 = 0 ∧ phi 3 1 = 3 ∧ phi 6 3 = 12 :=
   ⟨sanity_phi_two 4, phi_three_one_eq, phi_six_three_eq⟩
@@ -75,7 +77,7 @@ theorem spec_phi_recursive_values :
     phi 7 3 = 18 ∧ phi 13 4 = 45 :=
   ⟨phi_seven_three_eq, phi_thirteen_four_eq⟩
 
-/-- `structure3` has complexity `3`, latency at most `1`, and disjoint inputs/outputs. -/
+/-- `structure3` has complexity `3`, latency at most `1`, and `input 0 ≠ output 0`. -/
 theorem spec_structure3_properties :
     ComputationStructure.complexity structure3 = 3 ∧
     ComputationStructure.latency structure3 ≤ 1 ∧
@@ -96,13 +98,13 @@ theorem pos_structure13_reach_distinct :
     Reach structure13.edge (structure13.input 0) (structure13.output 1) :=
   (structure13.output_leaves 0 1).2 (by decide)
 
-/-- Every node of `structure3` has the same subtree as itself (`SameSubtree` reflexivity). -/
+/-- `input 0` of `structure3` has the same subtree as itself (`SameSubtree` reflexivity check). -/
 theorem pos_structure3_sameSubtree_refl :
     SameSubtree structure3.edge structure3.input
       (structure3.input 0) (structure3.input 0) :=
   ⟨Equiv.refl _, fun _ _ => Iff.rfl, fun _ _ => Iff.rfl⟩
 
-/-- Every output node of `structure3` satisfies `IsDBT`. -/
+/-- `output 0` of `structure3` satisfies `IsDBT`. -/
 theorem pos_structure3_isDBT_output :
     IsDBT structure3.edge (structure3.output 0) :=
   structure3.isDBT (structure3.output 0)

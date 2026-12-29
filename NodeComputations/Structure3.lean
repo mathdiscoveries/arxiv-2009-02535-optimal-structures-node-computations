@@ -23,7 +23,7 @@ namespace NodeComputations
 theorem phi_eq (n : ℕ) : phi n = phiStep n (fun k _ => phi k) := by
   rw [phi]
 
-/-- Theorem 1 (Base case (E1)): `φ(2, τ) = 0` for all `τ`. -/
+/-- The supporting lemma for base case (E1) gives `φ(2, τ) = 0` for all `τ`. -/
 theorem sanity_phi_two (τ : ℕ) : phi 2 τ = 0 := by
   rw [phi_eq]
   simp [phiStep]
@@ -183,7 +183,8 @@ def structure3 : ComputationStructure 3 (Bool × Fin 3) where
   output_leaves := fun i j =>
     (reach3_iff (false, i) (true, j)).trans (leaves3_aux i j)
 
-/-- The computation nodes of `structure3` are `y_1, y_2, y_3`. -/
+/-- The computation nodes of `structure3` are `y_0, y_1, y_2` in Lean
+(`y_1, y_2, y_3` in the one-based indexing of He, Cai, and Zhou). -/
 def computationNodes3 :
     {v : Bool × Fin 3 // ∀ i : Fin 3, ((false, i) : Bool × Fin 3) ≠ v} ≃
       Fin 3 where
@@ -221,8 +222,8 @@ theorem latency3 : structure3.latency ≤ 1 := by
   rw [same] at a2
   exact absurd (a2.symm.trans b1) (by decide)
 
-/-- Theorem 2 (Fig. 3(a) baseline): `𝒮_3` contains a structure of complexity `3 = 3 * 3 - 6`
-and latency at most `1`. -/
+/-- The example in Fig. 3(a) witnesses that `𝒮_3` contains a structure of complexity
+`3 = 3 * 3 - 6` and latency at most `1`. -/
 theorem sanity_three_inputs :
     ∃ (V : Type) (S : ComputationStructure 3 V),
       S.latency ≤ 1 ∧ S.complexity = 3 :=
