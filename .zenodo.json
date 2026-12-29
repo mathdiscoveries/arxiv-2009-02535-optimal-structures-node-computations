@@ -54,6 +54,11 @@
       "identifier": "https://doi.org/10.1007/978-3-642-31612-8_28",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1587/transcom.2018tti0001",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
