@@ -4,17 +4,17 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "source_sha256": "a8195e975de1fb2a63a89eeb1246c1f355800c3ddf03c101dd6332d90cf1a4f6",
-      "source_lines": 55,
-      "reader_sha256": "f3f601a559e90613e94a456e5390ae0b82535aa2fa7827298850ac799c54bd0a",
-      "reader_lines": 65,
+      "source_sha256": "19fc36a7024f23418b06616bd2edc1540c88e1ea02b40ceaf1733d9af5dc38cb",
+      "source_lines": 60,
+      "reader_sha256": "fd6a136b7fbe082538af4dd5dd33c6605956135056289405763fbdc5f95a163f",
+      "reader_lines": 80,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CITATION.cff",
-      "source_sha256": "e9dce401c5862be0f67945b2ef45dd1ddf606c73edf4815e61c0c15ea4272945",
+      "source_sha256": "1d73c618366abfa5df40de81525a04e80edec58104c96bfb3279b2c786191014",
       "source_lines": 10,
-      "reader_sha256": "7c983d961bcae51f302d8bd40ee2ed8b36a8ac4f8c82ea34d762c7e761dbfe6e",
+      "reader_sha256": "6cdc8acbde06ff3c838f96fd679934fc830af88f3e48039faa18e97f3fc875a5",
       "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
@@ -532,17 +532,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "107c6e92b3cd1e54f5759232e02a0d51cb5f7131c21ef508a66c159103bac74e",
+      "source_sha256": "6cd967b209200f26bf945e9cb97d1c42677ba60554aa194fca391171bf14fa28",
       "source_lines": 47,
-      "reader_sha256": "0d71205c3bb92b4571f429ab705f618ed78571ced5793993341c4f7d71e9d691",
+      "reader_sha256": "074a23975f0d3ed5edca64bc89753a937d80e9dd36bc5f1c8c6d84fecb504847",
       "reader_lines": 49,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "3c92fa9f8996ab175217e386edd7ca5c23c86534992ed7456b4e1707c4395571",
+      "source_sha256": "1a1e2db731f1102da3a647d83988255dae800bebc35c56ed20b19dca142d17d9",
       "source_lines": 161,
-      "reader_sha256": "70e4fa1fcc7877d5b2d57a85239b4aea52d85a92a70f6d4a8de438bc706ec8f2",
+      "reader_sha256": "91ebc01965c3305c3a41e8b88b86d3165cdcb085f268cf06689aee1e4b93cf3f",
       "reader_lines": 161,
       "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     }

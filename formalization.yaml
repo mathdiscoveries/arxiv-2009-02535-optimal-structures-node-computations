@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Counterexample to Construction 4 Optimality in Message Passing Node Computations"
+  name: "Counterexample to Construction 4 Optimality at (13, 4) (arXiv:2009.02535v3)"
   description: "He, Cai, and Zhou (arXiv:2009.02535v3; IEEE Trans. Inf. Theory 68(1):93-104, 2022, Conjecture 1 and eq. (4)) conjectured that Construction 4 minimizes the number of binary computation nodes over all structures S in S_n of latency at most tau for every n >= 2 and tau >= ceil(log_2(n - 1)). This pure-kernel Lean 4 formalization proves 3 compared theorems refuting Conjecture 1 at (n, tau) = (13, 4): existence of a computation structure in S_13 with latency at most 4 and complexity 43 (witnessed by a 56-node binary DAG); the exact Construction 4 value phi(13, 4) = 45 (matching Table I); and the negation of eq. (4) over all structures of latency at most tau. No theorem is proved here for the auxiliary complement-pair depth subclass pi(S) = ceil(log_2 n) or for an infinite family. https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["94B99", "05C20", "68R10"]
 
 sources:
-  - title: "Counterexample to Construction 4 Optimality in Message Passing Node Computations"
+  - title: "Counterexample to Construction 4 Optimality at (13, 4) (arXiv:2009.02535v3)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25467689"

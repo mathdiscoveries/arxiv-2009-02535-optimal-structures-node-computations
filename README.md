@@ -1,4 +1,4 @@
-# Counterexample to Construction 4 Optimality in Message Passing Node Computations (Lean 4)
+# Counterexample to Construction 4 Optimality at (13, 4) (arXiv:2009.02535v3) (Lean 4)
 
 Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization refuting Conjecture 1 / eq. (4) of X. He, K. Cai, and L. Zhou, *A Class of Optimal Structures for Node Computations in Message Passing Algorithms* (`arXiv:2009.02535v3`, Definitions 1–3, Constructions 1–4, eqs. (2) and (4), Table I, and Conjecture 1; published *IEEE Trans. Inf. Theory* 68(1):93–104, 2022), at `(n, τ) = (13, 4)`.
 

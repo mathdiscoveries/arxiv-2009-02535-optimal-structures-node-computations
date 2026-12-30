@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Counterexample to Construction 4 Optimality in Message Passing Node Computations (Lean 4 Formalization)",
+  "title": "Counterexample to Construction 4 Optimality at (13, 4) (arXiv:2009.02535v3)",
   "description": "Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization refuting Conjecture 1 / eq. (4) of He, Cai, and Zhou (arXiv:2009.02535v3; IEEE Trans. Inf. Theory 68(1):93-104, 2022) at (n, tau) = (13, 4). Proves 3 compared theorems: existence of an explicit 56-node binary DAG in S_13 with latency at most 4 and complexity 43; exact evaluation phi(13, 4) = 45 of Construction 4 matching Table I; and the refutation of eq. (4) over all structures in S_n of latency at most tau. The smaller class requiring pi(S) = ceil(log_2 n) is not settled, and no infinite family is claimed. Zero sorry outside Challenge.lean specification stubs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-2009-02535-optimal-structures-node-computations",
   "upload_type": "software",
   "access_right": "open",
@@ -59,6 +59,21 @@
       "identifier": "https://doi.org/10.1587/transcom.2018tti0001",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1208.0554",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1304.0513",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1904.06666",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
