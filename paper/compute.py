@@ -5,8 +5,8 @@ Verifies:
    (n = 13, complexity c = 43, latency l = 4, second depth parameter pi = 5)
    matching NodeComputations/Counterexample13.lean vertex-for-vertex,
    including direct IsDBT unique-parent verification on all 56 ancestor
-   subgraphs, explicit length-4 witness-path verification, and 86 exhaustive
-   negative mutation checks across every computation node.
+   subgraphs, explicit length-4 witness-path verification, and 86 prescribed
+   negative mutation checks (two per computation node).
 2. Exact Construction 4 complexity phi(n, tau) via two independent engines:
    (a) Algorithm 1 4D dynamic programming from arXiv:2009.02535v3 Section VI,
    and (b) a standalone memoized direct-recursion evaluator implementing

@@ -308,7 +308,7 @@ def make_gadget_dag(out_path: Path) -> None:
         draw_box(ax1, x, y, bw, bh, lbl, fc=fc, ec=ec, fs=7.5,
                  bold=(k in ('z', 'P0')))
 
-    # Right panel: Inter-block assembly (Levels 2 -> 3 -> 4), planar wiring
+    # Right panel: Inter-block assembly (Levels 2 -> 3 -> 4), symmetric level 2-to-3 wiring (edges cross)
     ax2.set_xlim(0, 9.35)
     ax2.set_ylim(-0.30, 5.12)
     ax2.axis('off')
